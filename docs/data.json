@@ -1,220 +1,146 @@
 {
-  "generated_at": "2026-12-02T09:51+00:00",
-  "count": 77,
+  "generated_at": "2026-12-03T14:13+00:00",
+  "count": 97,
   "jobs": [
     {
-      "score": 87,
-      "title": "Life Insurance Administrative Assistant",
-      "company": "Tangri Insurance & Financial Group Inc.",
+      "score": 84,
+      "title": "Administrative assistant, legal",
+      "company": "Balraj Singh Hayer Professional Corporation",
       "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/5983281557?utm_medium=api&utm_source=faa80cd6",
+      "url": "https://www.adzuna.ca/details/5986295951?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$41,600\u2013$41,600",
-      "salary_min": 41600,
-      "job_type": "Full-time",
-      "posted_date": "2026-11-30T05:56:12Z",
-      "description": "Job Responsibility: Job Summary: We are seeking an organized, proactive, and detail-oriented Administrative Assistant with a valid LLQP (Life License Qualification Program) license. The successful candidate will play a key role in our team, performing a variety of administrative tasks, assisting with insurance sales, and managing our social media presence. Key Responsibilities: Administrative Supp",
+      "salary": "$69,000\u2013$70,000",
+      "salary_min": 69000,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T08:19:16Z",
+      "description": "Education: Exp\u00e9rience: Education College, CEGEP or other non-university certificate or diploma from a program of 1 year to 2 years Tasks Open and distribute regular and electronic incoming mail and other material Schedule and confirm appointments Maintain filing system Record and prepare minutes of court sessions, meetings or conferences Determine and establish office procedures and routines Prepa",
       "matched_keywords": [
         "administrative assistant",
         "AI",
-        "sales",
+        "STEM",
+        "administrative"
+      ]
+    },
+    {
+      "score": 81,
+      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
+      "company": "VF Corporation",
+      "location": "Vaughan, York region",
+      "url": "https://www.adzuna.ca/land/ad/5986033244?se=zmUTNSPv8RGk495jugcYOw&utm_medium=api&utm_source=faa80cd6&v=14194DC2810B053518DB54E5E36F97333BC2E4CE",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 81,
+      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
+      "company": "VF Corporation",
+      "location": "Vaughan, York region",
+      "url": "https://www.adzuna.ca/land/ad/5986033244?se=DBd0NSPv8RGIzMT7mpxZzQ&utm_medium=api&utm_source=faa80cd6&v=14194DC2810B053518DB54E5E36F97333BC2E4CE",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 81,
+      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
+      "company": "VF Corporation",
+      "location": "Vaughan, York region",
+      "url": "https://www.adzuna.ca/land/ad/5986033244?se=ktPCNSPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=14194DC2810B053518DB54E5E36F97333BC2E4CE",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 81,
+      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
+      "company": "VF Corporation",
+      "location": "Vaughan, York region",
+      "url": "https://www.adzuna.ca/land/ad/5986033244?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=14194DC2810B053518DB54E5E36F97333BC2E4CE",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 81,
+      "title": "Administrative Assistant",
+      "company": "Ach\u0113v",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/5986015749?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$46,870\u2013$46,870",
+      "salary_min": 46870,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T05:25:24Z",
+      "description": "Summary Achev Administrative Assistant for Peel Employment Ontario will provide centralized administrative duties for the Employment Services program. Reporting to the Malton, Employment Services Coordinator, the Administrative assistant will be responsible for pre-screening and scheduling client appointments, preparing statistical reports, and providing administrative support. Duties & Responsibi",
+      "matched_keywords": [
+        "administrative assistant",
         "administrative",
         "scheduling"
       ]
     },
     {
-      "score": 84,
-      "title": "Remote Customer Service Representative",
-      "company": "Best-of-Life",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5983604719?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-30T15:31:35Z",
-      "description": "Explore a New Professional Direction We are looking for organized, motivated professionals who enjoy communicating with people, coordinating daily activities, and working independently. This opportunity is suited to individuals seeking greater flexibility, professional development, and a new direction where they can apply their existing skills while continuing to grow. We operate in the personal a",
-      "matched_keywords": [
-        "customer service representative",
-        "AI",
-        "customer service",
-        "leadership"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Technical Support Specialist",
-      "company": "EONCA Corporation o/a CCTV Direct",
-      "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/5983399417?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Full-time",
-      "posted_date": "2026-11-30T09:11:15Z",
-      "description": "Job Description Job Description CCTV Direct is a Canadian private company with its head office located in Mississauga, Ontario. CCTV Direct specializes in sales and distribution of security and surveillance equipment including state-of-the-art AI and IoT cameras, AI network and digital video recorders, cables and other accessories from market leaders based in Korea, Japan, China and Taiwan. We are",
-      "matched_keywords": [
-        "technical support",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Supervisor, Technical Support (English & French)- Hybrid",
-      "company": "Canon Canada",
-      "location": "Norval, Halton",
-      "url": "https://www.adzuna.ca/details/5981101444?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": "$73,100\u2013$80,000",
-      "salary_min": 73100,
-      "job_type": "Full-time",
-      "posted_date": "2026-11-27T15:36:07Z",
-      "description": "The Bilingual Supervisor, Technical Support is responsible for leading, coaching, and developing a team of Customer Support Representatives delivering exceptional customer service across Canada. Additionally, the Supervisor drives revenue growth by coaching agents on upselling and cross-selling opportunities, maintains high standards for B2B client satisfaction and supports both local and remote t",
-      "matched_keywords": [
-        "technical support",
-        "AI",
-        "customer service"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Supervisor, Technical Support (English & French)- Hybrid",
-      "company": "Canon Canada",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/details/5981845740?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": "$73,100\u2013$80,000",
-      "salary_min": 73100,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-28T09:21:32Z",
-      "description": "Job Description Job Description The Bilingual Supervisor, Technical Support is responsible for leading, coaching, and developing a team of Customer Support Representatives delivering exceptional customer service across Canada. Additionally, the Supervisor drives revenue growth by coaching agents on upselling and cross-selling opportunities, maintains high standards for B2B client satisfaction and ",
-      "matched_keywords": [
-        "technical support",
-        "AI",
-        "customer service"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358604?se=7C5mYjXu8RGCVKvD_uTuqg&utm_medium=api&utm_source=faa80cd6&v=4DBC66CC17D2710E2F4E235000077B343E1F3790",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
-      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Sales Associate",
-      "company": "Rogers",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/details/5982204586?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-28T20:22:14Z",
-      "description": "Sales Associate Our branded retail team is at the heart of our success. We represent the welcoming spirit of our company. Our retail teams are outgoing and approachable individuals who understand how our products and services fit into everyday life, and we're excited to show customers how that technology can enhance and simplify their lives. We deliver a seamless experience, value expertise, dedic",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358604?se=2g_OYjXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=4DBC66CC17D2710E2F4E235000077B343E1F3790",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
-      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358604?se=gO4HYzXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=4DBC66CC17D2710E2F4E235000077B343E1F3790",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
-      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358604?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=4DBC66CC17D2710E2F4E235000077B343E1F3790",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
-      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Customer Service Representative- Brampton",
-      "company": "Domino's Pizza Canada",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/details/5983398476?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Full-time",
-      "posted_date": "2026-11-30T09:08:08Z",
-      "description": "Job Description Job Description JOB DESCRIPTION \\n \\n \\n Hot job openings, fresh out of the oven! \\n \\n We are happy that you are interested in joining the Domino\u2019s team as a Customer Service Representative (CSR),here is a brief description of some of the responsibilities: \\n \\n CSRs are primarily responsible for providing exceptional customer service, making great Domino\u2019s Pizza products and main",
-      "matched_keywords": [
-        "customer service representative",
-        "AI",
-        "customer service"
-      ]
-    },
-    {
       "score": 81,
       "title": "Customer Service Representative",
-      "company": "Farm Boy Inc.",
-      "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/5983734181?utm_medium=api&utm_source=faa80cd6",
+      "company": "PH Vitres D'auto",
+      "location": "Woodbridge, York region",
+      "url": "https://www.adzuna.ca/details/5986347995?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-11-30T20:35:50Z",
-      "description": "Job Description Be part of what makes us different. You\u2019ll help create the welcoming, fresh shopping experience Farm Boy is known for by delivering outstanding customer service and keeping our department looking its best. With an eye for detail and a passion for teamwork, you\u2019ll ensure products are displayed beautifully and customers feel supported every step of their visit. Here are some of the o",
+      "posted_date": "2026-12-02T08:59:32Z",
+      "description": "Job Description Job Description Job Description \u2013 Customer Service Representative Title Customer Service Representative Reports To Office Coordinator Summary The Customer Service Representative (CSR) is responsible for serving customers in person and via the telephone. The CSR is accountable for dealing with customer complaints, inquiries and processing transactions. CSR follows all bank procedure",
+      "matched_keywords": [
+        "customer service representative",
+        "AI",
+        "customer service"
+      ]
+    },
+    {
+      "score": 81,
+      "title": "Customer Service Representative \u2013 Email Support",
+      "company": "HRS Talent Solutions",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/5988019867?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$60,840\u2013$64,480",
+      "salary_min": 60840,
+      "job_type": "Part-time",
+      "posted_date": "2026-12-03T08:21:19Z",
+      "description": "Customer Email Response Assistant Customer Service | Email Enquiries | Remote | Full-time or part-time | 29.25\u201331.00 per hour Help customers get a useful answer This remote role is centred on an assigned customer email inbox. You will read everyday questions, look up the information available to the support team, and write a reply that answers what you can. When an issue needs another person\u2019s rev",
       "matched_keywords": [
         "customer service representative",
         "AI",
@@ -223,35 +149,18 @@
     },
     {
       "score": 78,
-      "title": "IT Support Technician",
-      "company": "AGAT Laboratories",
-      "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/5984741645?utm_medium=api&utm_source=faa80cd6",
+      "title": "Technical Support Analyst",
+      "company": "Gip",
+      "location": "Markham, York region",
+      "url": "https://www.adzuna.ca/details/5986015078?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
+      "salary": "$65,000\u2013$70,000",
+      "salary_min": 65000,
       "job_type": "Contract",
-      "posted_date": "2026-12-01T08:33:01Z",
-      "description": "Job Description Job Description Your future is bright at AGAT! \\n \\n \\nAt AGAT Laboratories, we are the next step in your career! By joining AGAT, you become part of a dynamic, purpose-driven team that fosters innovation, collaboration, and personal growth. Our dedicated professionals come together every day with passion and determination, leveraging cutting-edge science to deliver solutions that ",
+      "posted_date": "2026-12-02T05:24:49Z",
+      "description": "Come help build the future, where our work makes the world work! SUMMARY Reporting to the Senior Manager, IT, the Technical Support Analyst provides technical support to employees and helps maintain IT infrastructure across local and remote offices. In this full-time contract role (1-year contract), you will resolve day-to-day technical issues, support core IT services, and help deliver hardware r",
       "matched_keywords": [
-        "IT support",
-        "AI"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "IT Support Technician",
-      "company": "AGAT Laboratories",
-      "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/5983781439?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-30T21:45:15Z",
-      "description": "Your future is bright at AGAT! At AGAT Laboratories, we are the next step in your career! By joining AGAT, you become part of a dynamic, purpose-driven team that fosters innovation, collaboration, and personal growth. Our dedicated professionals come together every day with passion and determination, leveraging cutting-edge science to deliver solutions that drive progress and create a more sustain",
-      "matched_keywords": [
-        "IT support",
+        "technical support",
         "AI"
       ]
     },
@@ -260,12 +169,12 @@
       "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
       "company": "VF Corporation",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358561?se=7C5mYjXu8RGCVKvD_uTuqg&utm_medium=api&utm_source=faa80cd6&v=CB5082CD1AE449D7C420EB31BC47591E48A9E120",
+      "url": "https://www.adzuna.ca/land/ad/5986033270?se=zmUTNSPv8RGk495jugcYOw&utm_medium=api&utm_source=faa80cd6&v=ED66F57A622DF471F3C94B6CDCDAED84622E37CB",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -277,12 +186,12 @@
       "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
       "company": "VF Corporation",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358561?se=2g_OYjXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=CB5082CD1AE449D7C420EB31BC47591E48A9E120",
+      "url": "https://www.adzuna.ca/land/ad/5986033270?se=DBd0NSPv8RGIzMT7mpxZzQ&utm_medium=api&utm_source=faa80cd6&v=ED66F57A622DF471F3C94B6CDCDAED84622E37CB",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -294,12 +203,12 @@
       "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
       "company": "VF Corporation",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358561?se=gO4HYzXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=CB5082CD1AE449D7C420EB31BC47591E48A9E120",
+      "url": "https://www.adzuna.ca/land/ad/5986033270?se=ktPCNSPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=ED66F57A622DF471F3C94B6CDCDAED84622E37CB",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -311,12 +220,12 @@
       "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
       "company": "VF Corporation",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/5984358561?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=CB5082CD1AE449D7C420EB31BC47591E48A9E120",
+      "url": "https://www.adzuna.ca/land/ad/5986033270?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=ED66F57A622DF471F3C94B6CDCDAED84622E37CB",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -325,16 +234,16 @@
     },
     {
       "score": 78,
-      "title": "Administrative Assistant- Safety",
-      "company": "Charger Logistics Inc",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/details/5983605597?utm_medium=api&utm_source=faa80cd6",
+      "title": "Administrative Assistant II",
+      "company": "Marriott",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/5987606308?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Full-time",
-      "posted_date": "2026-11-30T15:48:09Z",
-      "description": "Charger logistics Inc. is a world- class asset-based carrier with locations across North America. With over 20 years of experience providing the best logistics solutions, Charger logistics has transformed into a world-class transport provider and continue to grow. Charger logistics invests time and support into its employees to provide them with the room to learn and grow their expertise and work ",
+      "posted_date": "2026-12-03T05:04:40Z",
+      "description": "Additional Information Job Number 26154064 Job Category Administrative Location 2425 Mathewson Blvd. E Suite 100, Mississauga ON L4W 5K4, Canada VIEW ON MAP (https://www.google.com/maps?q=2425%20Mathewson%20Blvd.%20E%20Suite%20100%2C%20Mississauga%20ON%20L4W%205K4%2C%20Canada) Schedule Full Time Located Remotely? Y Position Type Non-Management Pay Range: $25.00-$31.00 per hour Bonus Eligible: Y JO",
       "matched_keywords": [
         "administrative assistant",
         "administrative"
@@ -342,91 +251,164 @@
     },
     {
       "score": 78,
-      "title": "Administrative Assistant- Safety",
-      "company": "Charger Logistics Inc",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/details/5984740580?utm_medium=api&utm_source=faa80cd6",
+      "title": "HVAC TECHNICAL CUSTOMER SERVICE REPRESENTATIVE",
+      "company": "Temspec Inc.",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/5983397525?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-11-30T09:06:40Z",
+      "description": "Job Description Job Description Position: HVAC TECHNICAL CUSTOMER SERVICE REPRESENTATIVE Location: Mississauga, Ontario Reports to: Engineering Supervisor - R&D and Service Employment Type: Full Time Category: Customer service Industry: Commercial and Institutional HVAC Compensation $48,000- $50,000 per year Company Overview: We are a company whose passion is to heat and cool the lives of our Cust",
+      "matched_keywords": [
+        "customer service representative",
+        "customer service"
+      ]
+    },
+    {
+      "score": 78,
+      "title": "Brand Ambassador",
+      "company": "Renewal by Andersen Metro & Midwest",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/5986351892?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T08:32:47Z",
-      "description": "Job Description Job Description Charger logistics Inc. is a world- class asset-based carrier with locations across North America. With over 20 years of experience providing the best logistics solutions, Charger logistics has transformed into a world-class transport provider and continue to grow. \\n Charger logistics invests time and support into its employees to provide them with the room to learn",
+      "posted_date": "2026-12-02T09:03:32Z",
+      "description": "Job Description Job Description \\n Renewal by Andersen is the custom division of Andersen Windows. Founded in 1903, Andersen Windows has been the world's largest and most recognized brand for exclusive window and door systems. Renewal by Andersen was founded with the objective of creating a different and better window and door replacement experience for homeowners. \\n \\n \\n Open the Window to Your",
       "matched_keywords": [
-        "administrative assistant",
-        "administrative"
+        "brand ambassador",
+        "STEM"
+      ]
+    },
+    {
+      "score": 75,
+      "title": "Applications Technician",
+      "company": "Tech Tammina LLC",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/5986342138?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T08:52:41Z",
+      "description": "Job Description Job Description POSITION: Applications Technician \\nDURATION: Permanent, Full-Time \\nLOCATION: Mississauga, ON (on-site) \\n \\nQualifications: \\n \\n2\u20133 years of experience providing technical support in both hardware and software environments. \\nStrong analytical and problem-solving abilities with effective communication skills for technical reporting and customer support. \\nHands-o",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 62,
+      "title": "STEM Instructor (Machine Learning  Arduino Hardware Development) (Canada Summer Job 2026 - 8 Weeks)",
+      "company": "CAROBOT Learning and Research",
+      "location": "Markham, York region",
+      "url": "https://www.adzuna.ca/details/5986330992?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$39,520\u2013$39,520",
+      "salary_min": 39520,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T08:44:23Z",
+      "description": "Job Description Job Description About the Organization: \\n CAROBOT Learning and Research Organization is an Ontario-based not-for-profit corporation focusing on promoting and teaching technology-related topics. \\n We have multiple openings available. \\n Rate / Hours: $19.00, 35 hours per week for 8 weeks (280 hours) \\n Job start date (Tentative): May 4, 2026 \\n We are looking for individuals who: ",
+      "matched_keywords": [
+        "STEM instructor",
+        "Arduino",
+        "AI",
+        "machine learning",
+        "STEM"
       ]
     },
     {
       "score": 61,
-      "title": "Online Python Instructor (Ages 8\u201314)",
-      "company": "Etalk Hub Inc",
-      "location": "Vancouver, Greater Vancouver",
-      "url": "https://www.adzuna.ca/details/5983884435?utm_medium=api&utm_source=faa80cd6",
+      "title": "Online Forms Administration Assistant",
+      "company": "HRS Talent Solutions",
+      "location": "Brampton, Peel region",
+      "url": "https://www.adzuna.ca/details/5988019878?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-30T23:16:00Z",
-      "description": "This is a remote position. Location: Remote / Vancouver, BC (Pacific Time) Type: Part-time / Contract / Flexible hours Schedule: Thursday 6:00 pm Vancouver time About Us We\u2019re an online coding school Kids Coding Online (powered by eTalk.ai), helping kids aged 8 to 14 learn real programming through fun, project-based courses \u2014 including Scratch, Python, Roblox, Minecraft Modding, Web Development, a",
+      "salary": "$58,760\u2013$62,400",
+      "salary_min": 58760,
+      "job_type": "Part-time",
+      "posted_date": "2026-12-03T08:21:19Z",
+      "description": "Online Form Review Assistant Customer Service / Forms Intake / Remote Full-time or part-time Compensation: 28.25\u201330.00 per hour Check that a submitted form is ready for the next person In this role, you will review incoming online forms for the basic information the next team needs. You will not decide whether an applicant, customer, or request qualifies for a service. Your work is to notice missi",
       "matched_keywords": [
-        "coding instructor (partial)",
-        "Python",
-        "AI"
-      ]
-    },
-    {
-      "score": 59,
-      "title": "Distribution Customer Service Representative",
-      "company": "NFI Industries",
-      "location": "Milton, Halton",
-      "url": "https://www.adzuna.ca/details/5984429044?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Full-time",
-      "posted_date": "2026-12-01T05:56:29Z",
-      "description": "Job Responsibility: Overview: The Distribution Customer Service Representative carries out all customer service activities such as responding to inquiries, processing orders and receipts and handling complaints in a prompt, courteous and effective manner. Other responsibilities include answering/routing telephone calls, greeting visitors, scheduling and other clerical duties as directed by Custome",
-      "matched_keywords": [
-        "customer service representative",
-        "AI",
-        "customer service",
-        "scheduling"
-      ]
-    },
-    {
-      "score": 56,
-      "title": "Technical Support Specialist",
-      "company": "GoCanvas",
-      "location": "Abbotsford, Fraser Valley",
-      "url": "https://www.adzuna.ca/details/5984749829?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T08:36:16Z",
-      "description": "Job Description The Tier 1 Technical Support Specialist is a mid-level customer service position, assists customers via telephone, chat and email who require help in navigating our products, managing or migrating their account information, software licenses, subscriptions, basic troubleshooting as well as assisting with product usage questions. Your Most Important Initiatives: Serves as a mid-leve",
-      "matched_keywords": [
-        "technical support",
+        "customer service representative (partial)",
         "AI",
         "customer service"
       ]
     },
     {
-      "score": 56,
-      "title": "Technical Support Representative (Insurance)",
-      "company": "Recrute Action",
-      "location": "Markham, York region",
-      "url": "https://www.adzuna.ca/details/5983829001?utm_medium=api&utm_source=faa80cd6",
+      "score": 59,
+      "title": "(IMMEDIATE HIRE) Customer Service Representative",
+      "company": "Regius Initiative",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5974243339?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$54,433\u2013$54,433",
-      "salary_min": 54433,
+      "salary": "$49,920\u2013$49,920",
+      "salary_min": 49920,
+      "job_type": "Not specified",
+      "posted_date": "2026-11-21T10:24:30Z",
+      "description": "Job Description Job Description Regius is seeking a Customer Service Representatives to join our ever-growing team! You will represent internationally-known brands and partake in new customer acquisition. Responsibilities: Sales and Customer service are pivotal to this role Present and promote a multitude of brands to new and existing customers Acquire potential customers on behalf of brands being",
+      "matched_keywords": [
+        "customer service representative",
+        "AI",
+        "customer service",
+        "sales"
+      ]
+    },
+    {
+      "score": 59,
+      "title": "Customer Service Representative",
+      "company": "EMCO Waterworks/EMCO Aqueduc",
+      "location": "Fort McMurray region, Alberta",
+      "url": "https://www.adzuna.ca/details/5986336474?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T08:47:44Z",
+      "description": "Job Description As a Customer Service Representative, you will provide sales support to customers via telephone, email, and walk-ins to our Profit Centres. You will provide the highest level of customer service by answering customer inquiries, generating sales leads, and closing sales to increase profit sharing. You will also be responsible for picking, packing, and shipping customer orders. As we",
+      "matched_keywords": [
+        "customer service representative",
+        "AI",
+        "customer service",
+        "sales"
+      ]
+    },
+    {
+      "score": 59,
+      "title": "Sales Associate-Retail",
+      "company": "Roots",
+      "location": "Etobicoke, Toronto",
+      "url": "https://www.adzuna.ca/details/5985995307?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:12:44Z",
+      "description": "Sales Associate At Roots, our Sales Associates are brand ambassadors who enjoy building authentic connections and creating memorable experiences for every customer. We are looking for individuals who enjoy connecting with customers, act with integrity, embrace the freedom to express their individuality, take initiative, thrive in a collaborative environment, and are proud to support their team, co",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "customer service",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "IT Support Specialist",
+      "company": "Great Canadian Casinos",
+      "location": "Dundas, Hamilton region",
+      "url": "https://www.adzuna.ca/details/5986015788?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
       "job_type": "Full-time",
-      "posted_date": "2026-11-30T22:19:15Z",
-      "description": "Technical Support Representative (Insurance) Build your expertise in the insurance sector for our client by supporting brokerages and internal teams with system access, technical assistance, and day-to-day service requests. In this collaborative environment, you will help troubleshoot technical issues, manage requests from start to finish, provide clear and accurate guidance, and contribute to a c",
+      "posted_date": "2026-12-02T05:25:27Z",
+      "description": "Description Position Summary Under the general direction of the Manager, IT Support Services, the IT Support Specialist plays a critical role in delivering 1st & 2nd level technical support to maintain the smooth operation of technology systems & devices across our entertainment locations & home office. This position is responsible for ensuring adherence to policies & procedures while fostering a ",
       "matched_keywords": [
         "technical support",
-        "customer service",
+        "AI",
         "STEM"
       ]
     },
@@ -435,49 +417,13 @@
       "title": "Timberland: Seasonal Sales Associate - Toronto Premium Outlets",
       "company": "VF Corporation",
       "location": "Halton Hills, Halton",
-      "url": "https://www.adzuna.ca/land/ad/5984358540?se=7C5mYjXu8RGCVKvD_uTuqg&utm_medium=api&utm_source=faa80cd6&v=E755D083778653E5C26E8839C3A890F038C342B4",
+      "url": "https://www.adzuna.ca/land/ad/5986033245?se=zmUTNSPv8RGk495jugcYOw&utm_medium=api&utm_source=faa80cd6&v=F43563E9208F7AB496932F11C6086F478A1B5D9A",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 56,
-      "title": "Sales Associate",
-      "company": "Rogers",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5985502089?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T20:23:25Z",
-      "description": "Sales Associate Our branded retail team is at the heart of our success. We represent the welcoming spirit of our company. Our retail teams are outgoing and approachable individuals who understand how our products and services fit into everyday life, and we're excited to show customers how that technology can enhance and simplify their lives. We deliver a seamless experience, value expertise, dedic",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 56,
-      "title": "Sales Associate",
-      "company": "Rogers",
-      "location": "York region, Ontario",
-      "url": "https://www.adzuna.ca/details/5985502294?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T20:23:46Z",
-      "description": "Sales Associate Our branded retail team is at the heart of our success. We represent the welcoming spirit of our company. Our retail teams are outgoing and approachable individuals who understand how our products and services fit into everyday life, and we're excited to show customers how that technology can enhance and simplify their lives. We deliver a seamless experience, value expertise, dedic",
       "matched_keywords": [
         "sales associate",
         "AI",
@@ -489,13 +435,85 @@
       "title": "Timberland: Seasonal Sales Associate - Toronto Premium Outlets",
       "company": "VF Corporation",
       "location": "Halton Hills, Halton",
-      "url": "https://www.adzuna.ca/land/ad/5984358540?se=OK8-YzXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=E755D083778653E5C26E8839C3A890F038C342B4",
+      "url": "https://www.adzuna.ca/land/ad/5986033245?se=bmcMNiPv8RGanYXFtxyIQQ&utm_medium=api&utm_source=faa80cd6&v=F43563E9208F7AB496932F11C6086F478A1B5D9A",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Sales Associate",
+      "company": "Rogers Communications",
+      "location": "Concord, York region",
+      "url": "https://www.adzuna.ca/details/5986176824?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T07:48:07Z",
+      "description": "Our branded retail team is at the heart of our success. We represent the welcoming spirit of our company. Our retail teams are outgoing and approachable individuals who understand how our products and services fit into everyday life, and we\u2019re excited to show customers how that technology can enhance and simplify their lives. We deliver a seamless experience, value expertise, dedication, and commi",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Sales Associate",
+      "company": "Rogers Communications",
+      "location": "North York, Toronto",
+      "url": "https://www.adzuna.ca/details/5984616975?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-01T07:55:13Z",
+      "description": "Our branded retail team is at the heart of our success. We represent the welcoming spirit of our company. Our retail teams are outgoing and approachable individuals who understand how our products and services fit into everyday life, and we\u2019re excited to show customers how that technology can enhance and simplify their lives. We deliver a seamless experience, value expertise, dedication, and commi",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Sales Associate",
+      "company": "Structube",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5983399194?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Part-time",
+      "posted_date": "2026-11-30T09:10:25Z",
+      "description": "Job Description Job Description Company Description\\n \\n \\n This is a Part-time position! \\n Take your career to new heights at Structube! \\n STRUCTUBE is the perfect workplace for fans of modern and contemporary interior design, furniture and accessories. We foster an inspiring work environment where collaboration and camaraderie prevail, whether working in our stores or at our Head Office. \\n Wh",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "The North Face: Seasonal Sales Associate - Niagara",
+      "company": "VF Corporation",
+      "location": "Niagara on the Lake, Niagara",
+      "url": "https://www.adzuna.ca/land/ad/5986033312?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=685B3BA9077BC380886967AD7E7D0C2F6FC507D4",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At The North Face we dare to lead the world forward through Exploration. We were born to Explore, Disrupt and to Lead. We were born to Love Wild Places and to Spark Curiosity. We believe that exploration is a mindset - both on the mountain and off the mountain - and it infuses everything we do. As a community of explorers, we stay curious about new ideas, places, and people. So, before we get to t",
       "matched_keywords": [
         "sales associate",
         "AI",
@@ -507,12 +525,12 @@
       "title": "icebreaker: Seasonal Sales Associate - Calgary Touchlab",
       "company": "VF Corporation",
       "location": "Calgary, Calgary region",
-      "url": "https://www.adzuna.ca/land/ad/5984358654?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=AE475305041D2983A7E997F141FF10054901ED61",
+      "url": "https://www.adzuna.ca/land/ad/5986033283?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=7ED1C8AF0F49BF393485EE90E382F2E4FCE2D431",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Founded in 1995 in New Zealand, icebreaker is a pioneer of ethical and sustainable natural performance apparel. Now a part of the VF Corporation, icebreaker continues to challenge the status quo while championing natural, transparent, and responsible ways to do business. We're a community of passionate, authentic, and adventurous achievers! Today, we're a global brand with a diverse team across th",
       "matched_keywords": [
         "sales associate",
@@ -525,12 +543,12 @@
       "title": "Vans: Seasonal Sales Associate - Polo Park",
       "company": "VF Corporation",
       "location": "Winnipeg region, Manitoba",
-      "url": "https://www.adzuna.ca/land/ad/5984358709?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=9C083B7B3FFC89A74AF7BD3AD7A45F7E849AEE41",
+      "url": "https://www.adzuna.ca/land/ad/5986033293?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=C0E79DAFBDFB695B29981948DEEF3123E808802D",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans est la marque originale ancr\u00e9e dans le style de vie authentique du skateboard. Notre mission est d'inspirer et de donner \u00e0 chacun le pouvoir de vivre \u00ab Off The Wall \u00bb, en adoptant un esprit jeune fond\u00e9 sur la libert\u00e9, la non-conformit\u00e9 et le progr\u00e8s continu. Ce qui \u00e9tait \u00ab Off The Wall \u00bb hier est devenu la norme aujourd'hui, et chez Vans, nous croyons qu'il faut sans cesse nous surpasser. Ave",
       "matched_keywords": [
         "sales associate",
@@ -543,12 +561,12 @@
       "title": "The North Face: Seasonal Sales Associate - Montreal",
       "company": "VF Corporation",
       "location": "Canada",
-      "url": "https://www.adzuna.ca/land/ad/5984358640?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=70AA88C8285493B01BCBAA77A136E5868DF65E57",
+      "url": "https://www.adzuna.ca/land/ad/5986033290?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=555E804D008A206F3CE00ABEADFE751678802240",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Chez The North Face, nous osons faire avancer le monde gr\u00e2ce \u00e0 l'exploration.Nous sommes n\u00e9s pour explorer, bousculer les normes et diriger. Nous sommes passionn\u00e9s par les grands espaces et anim\u00e9s par la curiosit\u00e9. Pour nous, l'exploration est un \u00e9tat d'esprit \u2014 autant en montagne qu'en dehors \u2014 et elle influence tout ce que nous faisons. En tant que communaut\u00e9 d'explorateurs, nous restons curieux",
       "matched_keywords": [
         "sales associate",
@@ -561,13 +579,31 @@
       "title": "icebreaker: Seasonal Sales Associate - Touchlab Montr\u00e9al",
       "company": "VF Corporation",
       "location": "Canada",
-      "url": "https://www.adzuna.ca/land/ad/5984358637?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=7FFF1FED40C189A72495FE24F2453D21F23EA34C",
+      "url": "https://www.adzuna.ca/land/ad/5986033282?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=0B6A752761104F8097CD1973481E7EC4E519DA63",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Associ\u00e9 (e) aux ventes saisonnier ( \u00e8re ) Fond\u00e9e en 1995 en Nouvelle-Z\u00e9lande, icebreaker est une marque pionni\u00e8re dans les v\u00eatements de performance naturels, \u00e9thiques et durables. Aujourd'hui membre de VF Corporation , icebreaker continue de remettre en question le statu quo en favorisant des pratiques commerciales naturelles, transparentes et responsables. Nous sommes une communaut\u00e9 de personnes ",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Vans: Seasonal Sales Associate - Polo Park",
+      "company": "VF Corporation",
+      "location": "Manitoba, Canada",
+      "url": "https://www.adzuna.ca/land/ad/5986033315?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=AD4ED457CCC3C8CA029C130547FB762A1F333FF3",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "Vans est la marque originale ancr\u00e9e dans le style de vie authentique du skateboard. Notre mission est d\u2019inspirer et de donner \u00e0 chacun le pouvoir de vivre \u00ab Off The Wall \u00bb, en adoptant un esprit jeune fond\u00e9 sur la libert\u00e9, la non-conformit\u00e9 et le progr\u00e8s continu. Ce qui \u00e9tait \u00ab Off The Wall \u00bb hier est devenu la norme aujourd\u2019hui, et chez Vans, nous croyons qu\u2019il faut sans cesse nous surpasser. Ave",
       "matched_keywords": [
         "sales associate",
         "AI",
@@ -579,12 +615,12 @@
       "title": "The North Face: Seasonal Sales Associate - Montreal",
       "company": "VF Corporation",
       "location": "Qu\u00e9bec City, Qu\u00e9bec",
-      "url": "https://www.adzuna.ca/land/ad/5984358572?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=C4409D59822860EA50F01F8A8D1DF8D037B8476D",
+      "url": "https://www.adzuna.ca/land/ad/5986033242?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=5A8742E4BB3E5AAA6A17812C34D2A890A68AC08C",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Chez The North Face, nous osons faire avancer le monde gr\u00e2ce \u00e0 l\u2019exploration.Nous sommes n\u00e9s pour explorer, bousculer les normes et diriger. Nous sommes passionn\u00e9s par les grands espaces et anim\u00e9s par la curiosit\u00e9. Pour nous, l\u2019exploration est un \u00e9tat d\u2019esprit \u2014 autant en montagne qu\u2019en dehors \u2014 et elle influence tout ce que nous faisons. En tant que communaut\u00e9 d\u2019explorateurs, nous restons curieux",
       "matched_keywords": [
         "sales associate",
@@ -594,16 +630,16 @@
     },
     {
       "score": 56,
-      "title": "Timberland: Seasonal Sales Associate - Vaughan Mills",
+      "title": "Vans: Seasonal Sales Associate - Quartier Dix30",
       "company": "VF Corporation",
-      "location": "Ontario, Canada",
-      "url": "https://www.adzuna.ca/land/ad/5984358552?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=7660524C86B94DE0A50C178C35B492E7D6A4996E",
+      "location": "Qu\u00e9bec City, Qu\u00e9bec",
+      "url": "https://www.adzuna.ca/land/ad/5986033310?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=285F99CD3AFA0FFE034CAFA6D3B468C96DE3FBEE",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
-      "description": "At Timberland, we\u2019re a force of nature. We\u2019re a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "Vans est la marque originale ancr\u00e9e dans le style de vie authentique du skateboard. Notre mission est d\u2019inspirer et de donner \u00e0 chacun le pouvoir de vivre \u00ab Off The Wall \u00bb, en adoptant un esprit jeune fond\u00e9 sur la libert\u00e9, la non-conformit\u00e9 et le progr\u00e8s continu. Ce qui \u00e9tait \u00ab Off The Wall \u00bb hier est devenu la norme aujourd\u2019hui, et chez Vans, nous croyons qu\u2019il faut sans cesse nous surpasser. Ave",
       "matched_keywords": [
         "sales associate",
         "AI",
@@ -612,16 +648,88 @@
     },
     {
       "score": 56,
-      "title": "Administrative Assistant (Entry Level)",
-      "company": "Evertz Microsystems Limited",
-      "location": "Burlington, Halton",
-      "url": "https://www.adzuna.ca/details/5983678425?utm_medium=api&utm_source=faa80cd6",
+      "title": "The North Face: Seasonal Sales Associate - Chinook Centre",
+      "company": "VF Corporation",
+      "location": "Stony Plain, Edmonton region",
+      "url": "https://www.adzuna.ca/land/ad/5986033268?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=A8351C215CA728069F548B292A65949D166B4303",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-11-30T18:43:00Z",
-      "description": "We are seeking a reliable, organized, and proactive Administrative Assistant to join our team. Administrators are vital to the success of our business model, playing a key role in both internal operations and client-facing excellence. In this position, you will work closely with various internal teams to generate new ideas and drive efficiencies that enhance our overall client experience. This rol",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At The North Face we dare to lead the world forward through Exploration. We were born to Explore, Disrupt and to Lead. We were born to Love Wild Places and to Spark Curiosity. We believe that exploration is a mindset - both on the mountain and off the mountain - and it infuses everything we do. As a community of explorers, we stay curious about new ideas, places, and people. So, before we get to t",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Timberland: Seasonal Sales Associate - Toronto Premium Outlets",
+      "company": "VF Corporation",
+      "location": "Halton Hills, Halton",
+      "url": "https://www.adzuna.ca/land/ad/5986033245?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=F43563E9208F7AB496932F11C6086F478A1B5D9A",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "The North Face: Seasonal Sales Associate - Chinook Centre",
+      "company": "VF Corporation",
+      "location": "Calgary, Calgary region",
+      "url": "https://www.adzuna.ca/land/ad/5986033286?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=508E0B0D509CF38826AB70A10FEBDD5132C9C1BE",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "At The North Face we dare to lead the world forward through Exploration. We were born to Explore, Disrupt and to Lead. We were born to Love Wild Places and to Spark Curiosity. We believe that exploration is a mindset - both on the mountain and off the mountain - and it infuses everything we do. As a community of explorers, we stay curious about new ideas, places, and people. So, before we get to t",
+      "matched_keywords": [
+        "sales associate",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Administrative Assistant",
+      "company": "ICONMA, LLC",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986353010?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$33,592\u2013$42,723",
+      "salary_min": 33592,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T09:05:03Z",
+      "description": "Job Description Job Description Our Client, a Banking company, is looking for an Administrative Assistant for their Toronto, ON/ Hybrid location. \\n \\n Responsibilities: \\n \\n Customer \\n Provide a high level of administrative support ensuring quality service and professionalism at every interaction. \\n Act as the point of contact among executives, employees, clients and other external partners. \\",
+      "matched_keywords": [
+        "administrative assistant",
+        "AI",
+        "administrative"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "HR Administrative Assistant",
+      "company": "Evertz Microsystems Limited",
+      "location": "Burlington, Halton",
+      "url": "https://www.adzuna.ca/details/5986740958?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T16:30:02Z",
+      "description": "This position is ideal for recent graduates. We are seeking a detail-oriented and organized Administrative Assistant to join our Human Resources team. The Administrative Assistant will be responsible for providing administrative support across all areas of HR and ensuring smooth day-to-day operations. Responsibilities: Conduct full-cycle recruitment Coordinate and facilitate the onboarding process",
       "matched_keywords": [
         "administrative assistant",
         "AI",
@@ -631,33 +739,51 @@
     {
       "score": 56,
       "title": "Administrative Assistant",
-      "company": "Baptist Housing Seniors Living",
-      "location": "Maple Ridge, Greater Vancouver",
-      "url": "https://www.adzuna.ca/details/5983784020?utm_medium=api&utm_source=faa80cd6",
+      "company": "NR Consulting LLC",
+      "location": "Dartmouth, Halifax region",
+      "url": "https://www.adzuna.ca/details/5986300239?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
-      "job_type": "Part-time",
-      "posted_date": "2026-11-30T21:46:40Z",
-      "description": "Administrative Assistant Maple Towers | Maple Ridge, British Columbia, Canada | Permanent Part-Time The Opportunity At Baptist Housing, every day is an opportunity for you to help seniors experience life well in supportive communities. As an Administrative Assistant at Maple Towers in Maple ridge, you will play a key role in supporting the daily operations of our seniors\u2019 rental community while cr",
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T08:20:44Z",
+      "description": "Job Description Job Description Job Title: Administrative Assistant \\n\\n Location: Dartmouth, NS \\n Pay Rate: $17 $18 CAD/hour \\n Job Type: Contract 2 months (with possible extension) \\n\\n Job Description: \\n\\n We are looking for an Administrative Assistant to provide general administrative and office support. The candidate will be responsible for organizing and coordinating administrative activit",
       "matched_keywords": [
         "administrative assistant",
-        "AI",
-        "administrative"
+        "administrative",
+        "scheduling"
       ]
     },
     {
       "score": 56,
-      "title": "Customer Service Representative",
-      "company": "Support Services Group",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5983399582?utm_medium=api&utm_source=faa80cd6",
+      "title": "Bilingual Customer Service Representative (Insurance)",
+      "company": "Tech Tammina LLC",
+      "location": "Georgetown, Halton",
+      "url": "https://www.adzuna.ca/details/5986331998?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$40,248\u2013$40,248",
-      "salary_min": 40248,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-30T09:12:06Z",
-      "description": "Job Description Job Description About the Call Center Representative Position\\n We're seeking a personable, customer service oriented individual to join our team as a Seasonal Call Center Representative. As the primary link between our company and both current and potential clients, you'll be responsible for providing top-notch assistance to those reaching out to us over the phone. \\n In addition ",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T08:45:00Z",
+      "description": "Job Description Job Description Job Title: Bilingual Customer Service Representative (Insurance) \\n\\n Location: Georgetown, ON (100% in-office) \\n\\n Salary: $50,000 \u2013 $70,000 per year (commensurate with experience) \\n\\n Industry: Insurance \\n\\n License Requirement: Must have active RIBO License \\n\\n Languages: Fluent in English and Spanish \\n\\n System Knowledge: Proficiency with TAM (The Agency Ma",
+      "matched_keywords": [
+        "customer service representative",
+        "customer service",
+        "STEM"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Customer Service Representative - Bilingual (French)",
+      "company": "Uline Canada Corporation",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986651388?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T14:33:24Z",
+      "description": "Customer Service Representative - Bilingual (English / French) Pay from $35 to $40 per hour with significant growth and earning potential! Toronto Branch - Milton, ON Fast, friendly and customer focused. As a Uline Bilingual Customer Service Representative, you'll build customer relationships, provide solutions and deliver legendary service. Join a family-owned call centre where exceptional traini",
       "matched_keywords": [
         "customer service representative",
         "AI",
@@ -669,7 +795,7 @@
       "title": "Customer Service Representative",
       "company": "UW Management",
       "location": "Broadway, Winnipeg",
-      "url": "https://www.adzuna.ca/land/ad/5983339240?se=nvNjZjXu8RGcKPwAAL_ZKg&utm_medium=api&utm_source=faa80cd6&v=A49E2B8E6F257F3327BA078DEEE30880D045449E",
+      "url": "https://www.adzuna.ca/land/ad/5983339240?se=CivROSPv8RGanYXFtxyIQQ&utm_medium=api&utm_source=faa80cd6&v=A49E2B8E6F257F3327BA078DEEE30880D045449E",
       "source": "adzuna",
       "salary": "$750\u2013$1,050",
       "salary_min": 750,
@@ -684,51 +810,15 @@
     },
     {
       "score": 56,
-      "title": "FA - Customer Service Representative",
-      "company": "Fix Auto Abbotsford East",
-      "location": "Abbotsford, Fraser Valley",
-      "url": "https://www.adzuna.ca/land/ad/5984064242?se=nvNjZjXu8RGcKPwAAL_ZKg&utm_medium=api&utm_source=faa80cd6&v=A0EBCA06C6059E17715AA3B3703C36D90B997373",
-      "source": "adzuna",
-      "salary": "$37,960\u2013$49,920",
-      "salary_min": 37960,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T02:02:04Z",
-      "description": "Are you an Administrative Professional with exceptional customer service skills looking for an opportunity to be part of a great team in a busy collision center? Fix Auto Abbotsford is seeking a passionate and committed Customer Service Representative to join our team. At Fix Auto, we are committed to delivering the highest degree of customer satisfaction through superior workmanship and service. ",
-      "matched_keywords": [
-        "customer service representative",
-        "customer service",
-        "administrative"
-      ]
-    },
-    {
-      "score": 56,
-      "title": "Customer Service Representative",
-      "company": "POWERGROUP Resources",
-      "location": "Smithville, Niagara",
-      "url": "https://www.adzuna.ca/details/5984820773?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Full-time",
-      "posted_date": "2026-12-01T09:47:39Z",
-      "description": "The Wood Shed has been proudly serving Southern Ontario for over 30 years as a trusted supplier of quality lumber, live-edge slabs, hardwoods, reclaimed wood, woodworking supplies, and custom wood products. We take pride in delivering exceptional products, expert advice, and outstanding customer service to contractors, woodworkers, builders, and homeowners alike. As we continue to grow, we are loo",
-      "matched_keywords": [
-        "customer service representative",
-        "AI",
-        "customer service"
-      ]
-    },
-    {
-      "score": 56,
       "title": "Customer Service Representative",
       "company": "Farm Boy Inc.",
-      "location": "Kingston, Lennox and Addington",
-      "url": "https://www.adzuna.ca/details/5985510593?utm_medium=api&utm_source=faa80cd6",
+      "location": "Ottawa, Ottawa region",
+      "url": "https://www.adzuna.ca/details/5986335718?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T20:36:49Z",
+      "posted_date": "2026-12-02T08:47:17Z",
       "description": "Job Description Be part of what makes us different. You\u2019ll help create the welcoming, fresh shopping experience Farm Boy is known for by delivering outstanding customer service and keeping our department looking its best. With an eye for detail and a passion for teamwork, you\u2019ll ensure products are displayed beautifully and customers feel supported every step of their visit. Here are some of the o",
       "matched_keywords": [
         "customer service representative",
@@ -737,19 +827,107 @@
       ]
     },
     {
-      "score": 53,
-      "title": "IT Support Technician - Calgary",
-      "company": "AGAT Laboratories",
-      "location": "Bridgeland, Calgary",
-      "url": "https://www.adzuna.ca/details/5985295684?utm_medium=api&utm_source=faa80cd6",
+      "score": 56,
+      "title": "Norton Brand Ambassador",
+      "company": "Acosta",
+      "location": "East York, Toronto",
+      "url": "https://www.adzuna.ca/details/5986021402?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Part-time",
+      "posted_date": "2026-12-02T05:29:12Z",
+      "description": "Description Premium is looking for a dedicated Norton Brand Ambassador to join us! Schedule : Weekends, some Fridays (10 AM - 5:30 PM) You will drive sales by partnering with store management, engaging with customers, and being the driving force behind making the Norton brand stand out. What\u2019s in it for you? Training provided by Premium. We invest in your growth because we believe in your potentia",
+      "matched_keywords": [
+        "brand ambassador",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Food Sampling Brand Ambassador",
+      "company": "Acosta",
+      "location": "East York, Toronto",
+      "url": "https://www.adzuna.ca/details/5986014709?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Part-time",
+      "posted_date": "2026-12-02T05:24:44Z",
+      "description": "Description Do you thrive in customer-facing environments and enjoy building connections with others? Join our team as a Brand Ambassador and create memorable consumer experiences by showcasing and sampling products from some of today\u2019s leading brands! At Mosaic, we help some of North America\u2019s most recognized brands connect with consumers through engaging, memorable experiences. With more than 30",
+      "matched_keywords": [
+        "brand ambassador",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Norton Brand Ambassador",
+      "company": "Acosta Group",
+      "location": "Oshawa, Durham region",
+      "url": "https://www.adzuna.ca/details/5985983974?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T15:46:08Z",
-      "description": "Your future is bright at AGAT! At AGAT Laboratories, we are the next step in your career! By joining AGAT, you become part of a dynamic, purpose-driven team that fosters innovation, collaboration, and personal growth. Our dedicated professionals come together every day with passion and determination, leveraging cutting-edge science to deliver solutions that drive progress and create a more sustain",
+      "posted_date": "2026-12-02T05:05:34Z",
+      "description": "DESCRIPTION Premium is looking for a dedicated Norton Brand Ambassador to join us! Schedule : Weekends, some Fridays (10 AM - 5:30 PM) You will drive sales by partnering with store management, engaging with customers, and being the driving force behind making the Norton brand stand out. What's in it for you?  Training provided by Premium.  We invest in your growth because we believe in your potent",
       "matched_keywords": [
-        "IT support",
+        "brand ambassador",
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Team Lead, oxio Technical Support",
+      "company": "Cogeco",
+      "location": "Burlington, Halton",
+      "url": "https://www.adzuna.ca/details/5986021382?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T05:29:09Z",
+      "description": "Our culture lifts you up\u2014there is no ego in the way. Our common purpose? We all want to win for our customers. We aim to always be evolving, dynamic, and ambitious. We believe in the power of genuine connections. Each employee is a part of what makes us unique on the market: agile and dedicated. Time Type: Regular Job Description : POSITION SUMMARY Oxio is not a traditional Telecommunications prov",
+      "matched_keywords": [
+        "technical support",
+        "AI"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Technical Support Specialist",
+      "company": "Rockwell Automation",
+      "location": "Canada",
+      "url": "https://www.adzuna.ca/details/5986027005?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$50,880\u2013$63,000",
+      "salary_min": 50880,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T05:33:31Z",
+      "description": "Rockwell Automation is a global technology leader focused on helping the world\u2019s manufacturers be more productive, sustainable, and agile. With more than 28,000 employees who make the world better every day, we know we have something special. Behind our customers - amazing companies that help feed the world, provide life-saving medicine on a global scale, and focus on clean water and green mobilit",
+      "matched_keywords": [
+        "technical support",
+        "AI"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Level 3 IT Support Engineer",
+      "company": "GTT, LLC",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986332100?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T08:45:05Z",
+      "description": "Job Description Job Description Level 3 IT Support Engineer \\n Location: Toronto, ON \\n Onsite Flexibility: Hybrid \\n Contract Details \\n Position Type: Contract Contract Duration: 12 months Pay Rate: C$45.00 C$60.00 / Hour (CAD) \\n Job Summary \\n One of GTT's clients is seeking a Level 3 IT Support Engineer to provide advanced technical support across enterprise infrastructure, server, network, a",
+      "matched_keywords": [
+        "technical support",
         "AI"
       ]
     },
@@ -758,12 +936,12 @@
       "title": "Vans: Seasonal Sales Associate - Mapleview",
       "company": "VF Corporation",
       "location": "Burlington, Halton",
-      "url": "https://www.adzuna.ca/land/ad/5984358545?se=OK8-YzXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=CE2578F9AD7D04D8C43D577FD14BD824E9C88B44",
+      "url": "https://www.adzuna.ca/land/ad/5986033227?se=bmcMNiPv8RGanYXFtxyIQQ&utm_medium=api&utm_source=faa80cd6&v=1BC1E8A5E5C0B5932FF2FA30C901A357B5DEB2B3",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -774,133 +952,14 @@
       "score": 53,
       "title": "Sales Associate",
       "company": "Glentel",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5978430206?utm_medium=api&utm_source=faa80cd6",
+      "location": "Burlington, Halton",
+      "url": "https://www.adzuna.ca/details/5978431183?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Contract",
-      "posted_date": "2026-11-25T09:07:05Z",
+      "posted_date": "2026-11-25T09:08:25Z",
       "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Barrie, Simcoe region",
-      "url": "https://www.adzuna.ca/details/5978432769?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-25T09:11:54Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "London, Middlesex",
-      "url": "https://www.adzuna.ca/details/5978432832?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-25T09:12:02Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Brantford, Brant region",
-      "url": "https://www.adzuna.ca/details/5978434543?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-25T09:15:27Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Halifax, Halifax region",
-      "url": "https://www.adzuna.ca/details/5978431528?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Full-time",
-      "posted_date": "2026-11-25T09:08:55Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Cambridge, Waterloo region",
-      "url": "https://www.adzuna.ca/details/5978432480?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-25T09:11:09Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Calgary, Calgary region",
-      "url": "https://www.adzuna.ca/details/5978432836?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-25T09:12:02Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate (English & Spanish/Tagalog preferred)",
-      "company": "Glentel",
-      "location": "Pickering, Durham region",
-      "url": "https://www.adzuna.ca/details/5978431568?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-11-25T09:08:59Z",
-      "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
       "matched_keywords": [
         "sales associate",
         "sales"
@@ -911,12 +970,12 @@
       "title": "Vans: Seasonal Sales Associate - Mapleview",
       "company": "VF Corporation",
       "location": "Burlington, Halton",
-      "url": "https://www.adzuna.ca/land/ad/5984358545?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=CE2578F9AD7D04D8C43D577FD14BD824E9C88B44",
+      "url": "https://www.adzuna.ca/land/ad/5986033227?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=1BC1E8A5E5C0B5932FF2FA30C901A357B5DEB2B3",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:11Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -928,12 +987,12 @@
       "title": "Vans: Seasonal Sales Associate - Richmond",
       "company": "VF Corporation",
       "location": "Richmond, Greater Vancouver",
-      "url": "https://www.adzuna.ca/land/ad/5984358643?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=E9E324A62CBB241223B17D200C18A6AA6825B116",
+      "url": "https://www.adzuna.ca/land/ad/5986033306?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=91B8CEC152E7A9C58116AF657F2140BE751779BB",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -942,32 +1001,15 @@
     },
     {
       "score": 53,
-      "title": "Vans: Seasonal Sales Associate - Metropolis At Metrotown",
+      "title": "Vans: Seasonal Sales Associate - Richmond",
       "company": "VF Corporation",
       "location": "Greater Vancouver, British Columbia",
-      "url": "https://www.adzuna.ca/land/ad/5984358639?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=407ABB9AB76536C7DDB0BFA8B41EF477FB827195",
+      "url": "https://www.adzuna.ca/land/ad/5986033262?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=F90EDF8FF076DF3B795E79A411D7532E14CD411E",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
-      "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday\u2019s \u201cOff The Wall\u201d moment is today\u2019s new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Ontario, Canada",
-      "url": "https://www.adzuna.ca/land/ad/5984358667?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=E505E29B01B660BDF1DA945026D20F22E3D7F03D",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday\u2019s \u201cOff The Wall\u201d moment is today\u2019s new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -979,13 +1021,47 @@
       "title": "Vans: Seasonal Sales Associate - Metropolis At Metrotown",
       "company": "VF Corporation",
       "location": "Burnaby, Greater Vancouver",
-      "url": "https://www.adzuna.ca/land/ad/5984358679?se=UnN5YzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=7DFF7AC467BD14C6327AC1861768E3AFACFE87DF",
+      "url": "https://www.adzuna.ca/land/ad/5986033232?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=7995F2A46ABF17AE21E2D9EC6DD17B3E8F94B154",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T04:40:12Z",
+      "posted_date": "2026-12-02T05:42:47Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Vans: Seasonal Sales Associate - Guildford Town Centre",
+      "company": "VF Corporation",
+      "location": "Surrey, Greater Vancouver",
+      "url": "https://www.adzuna.ca/land/ad/5986033298?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=3DD2947C506B0C13A212EAAAFE133E0136F4ADB1",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Vans: Seasonal Sales Associate - West Edmonton Mall",
+      "company": "VF Corporation",
+      "location": "Stony Plain, Edmonton region",
+      "url": "https://www.adzuna.ca/land/ad/5986033316?se=phdbNiPv8RGAxqvUSc_pfA&utm_medium=api&utm_source=faa80cd6&v=3BA7DEC17E5B8A62CBC79D2723E6522BFCAE008D",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:42:47Z",
+      "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday\u2019s \u201cOff The Wall\u201d moment is today\u2019s new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
         "sales"
@@ -996,13 +1072,64 @@
       "title": "Administrative Assistant",
       "company": "Kelly Services",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5985047717?utm_medium=api&utm_source=faa80cd6",
+      "url": "https://www.adzuna.ca/details/5986330925?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$50,960\u2013$50,960",
-      "salary_min": 50960,
-      "job_type": "Contract",
-      "posted_date": "2026-12-01T13:10:07Z",
-      "description": "For those who want to keep growing, learning, and evolving. We at Kelly\u00ae hear you, and we\u2019re here for you! We\u2019re seeking an Administrative Assistant II to work at a leading organization in Downtown Toronto, ON. Sound good? Take a closer look below. You owe it to yourself to consider this great new opportunity. Salary/Pay Rate/Compensation: $24.50/hr  4% vacation pay Shift: Mon-Fri, core business h",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T08:44:17Z",
+      "description": "Job Description Job Description For those who want to keep growing, learning, and evolving. We at Kelly\u00ae hear you, and we\u2019re here for you! We\u2019re seeking an Administrative Assistant II to work at a leading organization in Downtown Toronto, ON. Sound good? Take a closer look below. You owe it to yourself to consider this great new opportunity. Salary/Pay Rate/Compensation: $24.50/hr  4% vacation pay",
+      "matched_keywords": [
+        "administrative assistant",
+        "administrative"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Administrative Assistant",
+      "company": "Northern Transformer",
+      "location": "Maple, York region",
+      "url": "https://www.adzuna.ca/details/5987625557?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$45,000\u2013$50,000",
+      "salary_min": 45000,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-03T05:13:44Z",
+      "description": "Administrative Assistant Company: Northern Transformer Corporation Location: Vaughan and/or Innisfil, ON Job Type: Full-Time, Permanent Work Hours: 8:30AM \u2013 5:00PM Department: Administration/Finance Salary: $45,000 - $50,000 (based on experience) About Northern Transformer Northern Transformer Corporation is a Canadian-owned, fast-growing manufacturer of power transformers and mobile substations. ",
+      "matched_keywords": [
+        "administrative assistant",
+        "administrative"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Administrative Assistant",
+      "company": "Northern Transformer",
+      "location": "Maple, York region",
+      "url": "https://www.adzuna.ca/details/5986351855?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T09:03:30Z",
+      "description": "Job Description Job Description \\n \\n Administrative Assistant \\n Company: Northern Transformer Corporation \\n Location: Vaughan and/or Innisfil, ON \\n Job Type: Full-Time, Permanent \\n Work Hours: 8:30AM \u2013 5:00PM \\n Department: Administration/Finance \\n Salary: $45,000 - $50,000 (based on experience) \\n \\n About Northern Transformer \\n Northern Transformer Corporation is a Canadian-owned, fast-gr",
+      "matched_keywords": [
+        "administrative assistant",
+        "administrative"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Administrative assistant - office",
+      "company": "SAUNDERS PLUMBING & HEATING INC.",
+      "location": "Scarborough, Toronto",
+      "url": "https://www.adzuna.ca/details/5988024602?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": 41600,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-03T08:21:49Z",
+      "description": "Education: Exp\u00e9rience: Education No degree, certificate or diploma Computer and technology knowledge MS Excel MS Outlook MS Windows MS Word Quick Books Screening questions Are you currently a student? Do you have experience working in this field? Do you have the required certifications listed in the job posting? Do you meet the language requirements listed in the job posting for the position (Engl",
       "matched_keywords": [
         "administrative assistant",
         "administrative"
@@ -1013,30 +1140,13 @@
       "title": "Administrative Assistant",
       "company": "Pivotal LLP",
       "location": "Springbrook, Red Deer region",
-      "url": "https://www.adzuna.ca/details/5984734938?utm_medium=api&utm_source=faa80cd6",
+      "url": "https://www.adzuna.ca/details/5986024098?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T08:30:45Z",
-      "description": "Job Description Job Description Job Description \\n The Administrative Assistant (Flex) provides adaptable support across departments, ensuring efficiency, professionalism, and excellent client service. Reporting to the Administrative Supervisor, this role balances core administrative duties with seasonal demands, particularly during tax season, when oversight of procedures and workflows is critica",
-      "matched_keywords": [
-        "administrative assistant",
-        "administrative"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Administrative Assistant",
-      "company": "S3 Group Ltd.",
-      "location": "Swift Current, Swift Current region",
-      "url": "https://www.adzuna.ca/details/5983400433?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
+      "salary": "$48,000\u2013$58,000",
+      "salary_min": 48000,
       "job_type": "Full-time",
-      "posted_date": "2026-11-30T09:16:07Z",
-      "description": "Job Description Job Description S3 Group Ltd. is currently recruiting for an Administrative Assistant to join the team at our offices in Swift Current, SK . This is a full-time position starting immediately. \\n Since 1966, our company has been designing and building specialized equipment, products, and custom components for end-users and other manufacturers around the world. S3 fosters a respectfu",
+      "posted_date": "2026-12-02T05:30:55Z",
+      "description": "Job Description The Administrative Assistant (Flex) provides adaptable support across departments, ensuring efficiency, professionalism, and excellent client service. Reporting to the Administrative Supervisor, this role balances core administrative duties with seasonal demands, particularly during tax season, when oversight of procedures and workflows is critical. The role includes support to the",
       "matched_keywords": [
         "administrative assistant",
         "administrative"
@@ -1044,49 +1154,99 @@
     },
     {
       "score": 53,
-      "title": "Brand Ambassador - Vancouver",
-      "company": "Essential HR",
-      "location": "Vancouver, Greater Vancouver",
-      "url": "https://www.adzuna.ca/details/5984753833?utm_medium=api&utm_source=faa80cd6",
+      "title": "Customer Service Representative",
+      "company": "U-Haul",
+      "location": "Vernon, North Okanagan",
+      "url": "https://www.adzuna.ca/details/5982531348?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$41,600\u2013$62,400",
-      "salary_min": 41600,
-      "job_type": "Part-time",
-      "posted_date": "2026-12-01T08:38:17Z",
-      "description": "Job Description Job Description \\n Brand Ambassador \\n Part-Time Contractor \\n Cheekbone Beauty was founded in Canada in 2016 by Jennifer Harper. It is the first Indigenous-owned and founded colour cosmetics brand, on a mission to help every Indigenous person on the planet see and feel their enormous value while creating sustainable colour cosmetics that do not end up in a landfill. \\n Our Indigen",
+      "salary": "$37,960\u2013$39,520",
+      "salary_min": 37960,
+      "job_type": "Not specified",
+      "posted_date": "2026-11-29T05:06:30Z",
+      "description": "Canada This position is not eligible for employer sponsorship. Applicants must be legally authorized to work and must not require employer sponsorship. Compensation Range: $18.25 to $19.00 Hourly Location: 4401 25th Ave, Vernon, British Columbia V1T 7A5 Canada Are you a people person? Do you love helping others? U-Haul is in search of friendly, motivated people for the position of Customer Service",
       "matched_keywords": [
-        "brand ambassador",
-        "AI"
+        "customer service representative",
+        "customer service"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Customer Service Representative",
+      "company": "U-Haul",
+      "location": "Hamilton region, Ontario",
+      "url": "https://www.adzuna.ca/details/5971455041?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$36,608\u2013$38,688",
+      "salary_min": 36608,
+      "job_type": "Not specified",
+      "posted_date": "2026-11-19T04:56:33Z",
+      "description": "Canada This position is not eligible for employer sponsorship. Applicants must be legally authorized to work and must not require employer sponsorship. Compensation Range: $17.60 to $18.60 Hourly Location: 524 Upper Wellington, Hamilton, Ontario L9A3P5 Canada Are you a people person? Do you love helping others? U-Haul is in search of friendly, motivated people for the position of Customer Service ",
+      "matched_keywords": [
+        "customer service representative",
+        "customer service"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Customer Service Representative",
+      "company": "U-Haul",
+      "location": "Calgary, Calgary region",
+      "url": "https://www.adzuna.ca/details/5973924799?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$208,000\u2013$208,000",
+      "salary_min": 208000,
+      "job_type": "Not specified",
+      "posted_date": "2026-11-21T04:51:46Z",
+      "description": "Canada This position is not eligible for employer sponsorship. Applicants must be legally authorized to work and must not require employer sponsorship. Location: 5519 6th St SE, Calgary, Alberta T2H1L6 Canada Are you a people person? Do you love helping others? U-Haul is in search of friendly, motivated people for the position of Customer Service Representative. As a Customer Service Representativ",
+      "matched_keywords": [
+        "customer service representative",
+        "customer service"
       ]
     },
     {
       "score": 50,
-      "title": "Help Desk Technician (Oakville & Orillia, Ontario)",
-      "company": "Gold Staff",
-      "location": "Oakville, Halton",
-      "url": "https://www.adzuna.ca/details/5983400270?utm_medium=api&utm_source=faa80cd6",
+      "title": "Technical Support Analyst",
+      "company": "KAS Recruitment",
+      "location": "Surrey, Greater Vancouver",
+      "url": "https://www.adzuna.ca/details/5988019816?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$70,000\u2013$73,000",
-      "salary_min": 70000,
+      "salary": null,
+      "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-11-30T09:15:38Z",
-      "description": "Job Description Job Description Overview The Help Desk Technician is responsible for ensuring the efficient operation of the company\u2019s IT infrastructure. This role involves managing technical support, troubleshooting issues. Works closely with other departments to ensure that IT services meet the needs of the business. Reporting to the Manager, Information Technology, you will split your work onsi",
+      "posted_date": "2026-12-03T08:21:18Z",
+      "description": "Job Summary: We are seeking a motivated and outgoing Technical Support Analyst with 1\u20132 years of experience in IT support (or relevant education/certifications) to join our dynamic team. The ideal candidate will have foundational technical knowledge in Microsoft 365, Windows 11, and basic Microsoft Azure administration, alongside strong problem-solving skills and a passion for helping others. This",
       "matched_keywords": [
         "technical support"
       ]
     },
     {
       "score": 50,
-      "title": "Technical Support Specialist",
-      "company": "GoCanvas",
-      "location": "Abbotsford, Fraser Valley",
-      "url": "https://www.adzuna.ca/details/5984726216?utm_medium=api&utm_source=faa80cd6",
+      "title": "Technical Support Analyst",
+      "company": "BDO",
+      "location": "Winnipeg, Winnipeg region",
+      "url": "https://www.adzuna.ca/details/5985997106?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T08:27:47Z",
-      "description": "Job Description Job Description Company Description\\n \\n \\n SiteDocs, a GoCanvas company, is a leading provider of digital safety management software, trusted by thousands of teams to modernize and simplify workplace health and safety across construction, engineering, infrastructure, logistics, and beyond. We\u2019re the highest-rated EHS platform on Gartner-owned Capterra, empowering field teams and s",
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T05:14:06Z",
+      "description": "Putting people first, every day BDO is a firm built on a foundation of positive relationships with our people and our clients. Each day, our professionals provide exceptional service, helping clients with advice and insight they can trust. In turn, we offer an award-winning environment that fosters a people-first culture with a high priority on your personal and professional growth. Your Opportuni",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "Technical Support Analyst",
+      "company": "BDO",
+      "location": "Canada",
+      "url": "https://www.adzuna.ca/details/5986023148?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-02T05:30:46Z",
+      "description": "Putting people first, every day BDO is a firm built on a foundation of positive relationships with our people and our clients. Each day, our professionals provide exceptional service, helping clients with advice and insight they can trust. In turn, we offer an award-winning environment that fosters a people-first culture with a high priority on your personal and professional growth. Your Opportuni",
       "matched_keywords": [
         "technical support"
       ]
@@ -1095,82 +1255,367 @@
       "score": 50,
       "title": "Senior IT Support Specialist",
       "company": "Trader Interactive",
-      "location": "Etobicoke, Toronto",
-      "url": "https://www.adzuna.ca/details/5985506197?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T20:27:05Z",
-      "description": "Are you ready to be a big part of something big? At Trader Interactive, we make buying and selling a great experience. We're a group of go-getters who decided they didn't want to settle for the status quo. We come together as one team to build value and drive innovation across our industries - but we have fun while we do it and make sure our people are always our 1 priority. When it comes to your ",
-      "matched_keywords": [
-        "IT support"
-      ]
-    },
-    {
-      "score": 50,
-      "title": "Senior Manager, IT Support and Services",
-      "company": "Heart & Stroke",
-      "location": "Davisville, City of Toronto",
-      "url": "https://www.adzuna.ca/details/5985575894?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-01T21:45:45Z",
-      "description": "Who we are At Heart & Stroke our mission is to promote health, save lives and enhance recovery. We are committed to a culture that exemplifies our core values: champion health, practice humility, embrace change, drive impact, learn and grow and be heartfelt as we work together to beat heart disease and stroke. We believe in equity, diversity and inclusion \u2015 it\u2019s embedded in our values and core mis",
-      "matched_keywords": [
-        "IT support"
-      ]
-    },
-    {
-      "score": 50,
-      "title": "Brand Ambassador - Marketing Events & Demand Generation",
-      "company": "YuJa Inc.",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5984744072?utm_medium=api&utm_source=faa80cd6",
+      "url": "https://www.adzuna.ca/details/5986342801?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T08:33:39Z",
-      "description": "Job Description Job Description About Us \\n YuJa, Inc. is a leading provider of cloud-based digital compliance and accessibility solutions for regulated sectors worldwide. Serving clients in higher education, K-12, government, and healthcare, YuJa enables organizations to meet evolving regulatory demands while delivering engaging, secure, and accessible digital experiences. Our platforms such as L",
+      "posted_date": "2026-12-02T08:53:23Z",
+      "description": "Job Description Job Description Are you ready to be a big part of something big? \\n At Trader Interactive, we make buying and selling a great experience. We're a group of go-getters who decided they didn't want to settle for the status quo. We come together as one team to build value and drive innovation across our industries - but we have fun while we do it and make sure our people are always our",
+      "matched_keywords": [
+        "IT support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "IT Support Technician",
+      "company": "Amico",
+      "location": "Richmond Hill, York region",
+      "url": "https://www.adzuna.ca/details/5984707579?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-01T08:21:33Z",
+      "description": "Job Description Job Description IT Support Technician \\n \\n Richmond Hill, Ontario\\n Amico Corporation, a medical manufacturing company located in Richmond Hill (Hwy 7 & Leslie area), is looking for an IT Support Technician . The successful applicant will be self-motivated and disciplined, with MCP certification, a diploma from an accredited college or university, and at least 2 years\u2019 work experi",
+      "matched_keywords": [
+        "IT support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "Freelance IT Support Engineer",
+      "company": "Sybex Support Services Inc.",
+      "location": "Kamloops, Thompson-Nicola",
+      "url": "https://www.adzuna.ca/details/5974240902?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-11-21T10:23:37Z",
+      "description": "Job Description Job Description JOB DESCRIPTION \\n\\n Must Have: \\n\\n Service Now Tool, Active Directory, SCCM (Microsoft Configuration Manager). Imaging / autopilot, Intune / iPhones, Office 365, Windows10 / 11, Video Conference room support. Printer Issues, Hardware Troubleshooting, Blue Screen Error / Hardware Issues, Encryption, Network Support. \\n\\n Overview: \\n\\n We are seeking a skilled Desk",
+      "matched_keywords": [
+        "IT support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "Brand Ambassadors in Thunder Bay",
+      "company": "Karma Casting Inc.",
+      "location": "Thunder Bay, Ontario",
+      "url": "https://www.adzuna.ca/details/5986043891?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$41,600\u2013$47,840",
+      "salary_min": 41600,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:56:47Z",
+      "description": "Job Responsibility: Karma Casting is seeking enthusiastic Brand Ambassadors in Kitchener to represent our company and represent various brand. As a Brand Ambassador, you will be the face of our brand, engaging with customers to create a positive brand experience. Responsibilities: - Communicate product benefits and key features to potential customers- Conduct product demonstrations and provide sam",
       "matched_keywords": [
         "brand ambassador"
       ]
     },
     {
-      "score": 41,
-      "title": "Maintenance Supervisor / Lead Electrician",
-      "company": "Kelly Services",
-      "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/land/ad/5984741633?se=HGh0XjXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=0587E65021FEBFDB354A3866F5F52CBD6297EB46",
+      "score": 36,
+      "title": "Software Engineering Contractor (Intern)",
+      "company": "SquareShift Technologies",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986043634?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:56:45Z",
+      "description": "Job Responsibility: Job Information Industry IT Services City Toronto, ON State/Province Ontario Country Canada Zip/Postal Code M5H 2Y4 We are looking for a highly skilled and enthusiastic Software Engineering Contractor (Intern) to assist in the development and implementation of software solutions. The ideal candidate will have programming knowledge in either Java or Python, a strong academic bac",
+      "matched_keywords": [
+        "software intern (partial)",
+        "Python",
+        "Java"
+      ]
+    },
+    {
+      "score": 36,
+      "title": "Intern, Spatial AI",
+      "company": "Wayve",
+      "location": "Canada",
+      "url": "https://www.adzuna.ca/details/5987625088?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$190,000\u2013$190,000",
+      "salary_min": 190000,
+      "job_type": "Contract",
+      "posted_date": "2026-12-03T05:13:37Z",
+      "description": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that. Here\u2019s what this particular role covers. \ufe0f About the Spatial AI Team The Spatial AI team at Wayve Labs builds world cl",
+      "matched_keywords": [
+        "AI intern (partial)",
+        "AI",
+        "STEM"
+      ]
+    },
+    {
+      "score": 36,
+      "title": "Manager IT - Internal Audit/Gestionnaire de l'audit des ti, audit interne d'entreprise",
+      "company": "MDA",
+      "location": "Halifax region, Nova Scotia",
+      "url": "https://www.adzuna.ca/details/5986570937?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T08:33:01Z",
-      "description": "Job Description Job Description Electrical Maintenance Supervisor / Lead Electrician \\n Mississauga, ON | $100,000-$120,000  Bonus  RRSP Match  3 Weeks Vacation \\n Kelly Services is currently recruiting for an Electrical Maintenance Supervisor / Lead Electrician on behalf of a well-established food manufacturing company in Mississauga. \\n This is an excellent opportunity for a highly skilled Indus",
+      "posted_date": "2026-12-02T12:37:39Z",
+      "description": "Building the space between proven and possible, MDA Space (TSX:MDA) is a trusted mission partner to the global space industry. A robotics, satellite systems and geointelligence pioneer with a 55-year story of world firsts and more than 450 missions, MDA Space is a global leader in communications satellites, Earth and space observation, and space exploration and infrastructure. The MDA Space team o",
       "matched_keywords": [
+        "AI intern (partial)",
         "AI",
         "STEM"
       ]
     },
     {
       "score": 33,
-      "title": "Hard Facilities Management Optimization and Innovation Specialist (70309642)",
-      "company": "Sodexo Canada Ltd",
+      "title": "STEM Education Camp Instructors",
+      "company": "Mount Royal University",
+      "location": "Calgary, Calgary region",
+      "url": "https://www.adzuna.ca/details/5987656020?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-03T05:57:05Z",
+      "description": "Job Responsibility: Job Description: About MRU Founded in 1910 and located in Calgary, Alberta, Canada, Mount Royal University grew into a vibrant college in the 1930s and became a mid-sized university in 2009. Mount Royal has carved out a distinct niche by offering smaller class sizes, a robust liberal education and unique undergraduate programs. Currently, more than 15,000 credit students choose",
+      "matched_keywords": [
+        "STEM instructor (partial)",
+        "STEM"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Crane Technician",
+      "company": "Ontario Transit Group",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5984749731?utm_medium=api&utm_source=faa80cd6",
+      "url": "https://www.adzuna.ca/details/5986335821?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-01T08:36:15Z",
-      "description": "Job Description As a technical resource, you will split your focus between business development (50%) and operational support, optimization and innovation (50%) . On the business development side, you will provide technical expertise for new and existing opportunities, including due diligence, asset condition reviews, scope development, costing and mobilization planning. On the operations side, yo",
+      "posted_date": "2026-12-02T08:47:18Z",
+      "description": "Job Description The Crane Technician is responsible for the inspection, maintenance, troubleshooting, and repair of tower cranes and overhead cranes operating on OLS projects in Toronto. The role supports safe and reliable crane operations in accordance with manufacturer specifications, company procedures, and applicable regulations. The technician will work on: Potain Tower Cranes (Hammerhead and",
       "matched_keywords": [
-        "technical support (partial)",
+        "IT support (partial)",
         "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+      "company": "Bank of Montreal",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986027236?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$55,500\u2013$120,000",
+      "salary_min": 55500,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:33:41Z",
+      "description": "Application Deadline: 12/27/2027 Address: 33 Dundas Street West Job Family Group: Technology Co-op/Internship Term Dates: The Summer 2027 term begins on May 3, 2027 and concludes on August 13, 2027 . Due to the structured nature of the program, onboarding activities, and cohort experience, candidates are expected to be available for the full co-op/internship term. Availability for the entire progr",
+      "matched_keywords": [
+        "software intern (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+      "company": "Bank of Montreal",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986012486?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$55,500\u2013$120,000",
+      "salary_min": 55500,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:22:52Z",
+      "description": "Application Deadline: 12/27/2026 Address: 33 Dundas Street West Job Family Group: Technology Co-op/Internship Term Dates: The Summer 2027 term begins on May 3, 2027 and concludes on December 17, 2027 . Due to the structured nature of the program, onboarding activities, and cohort experience, candidates are expected to be available for the full co-op/internship term. Availability for the entire pro",
+      "matched_keywords": [
+        "software intern (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+      "company": "Bank of Montreal",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986028069?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$45,000\u2013$100,000",
+      "salary_min": 45000,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:34:55Z",
+      "description": "Application Deadline: 12/27/2026 Address: 33 Dundas Street West Job Family Group: Technology Co-op/Internship Term Dates: The Summer 2027 term begins on May 3, 2027 and concludes on August 13, 2027 . Due to the structured nature of the program, onboarding activities, and cohort experience, candidates are expected to be available for the full co-op/internship term. Availability for the entire progr",
+      "matched_keywords": [
+        "software intern (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+      "company": "Bank of Montreal",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986019956?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$45,000\u2013$100,000",
+      "salary_min": 45000,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:27:33Z",
+      "description": "Application Deadline: 12/27/2027 Address: 33 Dundas Street West Job Family Group: Technology Co-op/Internship Term Dates: The Summer 2027 term begins on May 3, 2027 and concludes on December 17, 2027 . Due to the structured nature of the program, onboarding activities, and cohort experience, candidates are expected to be available for the full co-op/internship term. Availability for the entire pro",
+      "matched_keywords": [
+        "software intern (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Full Stack Software Developer Intern",
+      "company": "Ericsson",
+      "location": "Qu\u00e9bec City, Qu\u00e9bec",
+      "url": "https://www.adzuna.ca/details/5986043542?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:56:44Z",
+      "description": "Job Responsibility: Stagiaire d\u00e9veloppeur de logiciels Full Stack D\u00e9but : 3 septembre Dur\u00e9e : 4 ou 8 moisLieu : Bureau de Montr\u00e9al (8275, route transcanadienne, St-Laurent (Qu\u00e9bec) Veuillez indiquer dans votre curriculum vitae ou une lettre d'accompagnement combien de mois vous \u00eates disponible pour. Veuillez ajouter vos relev\u00e9s de notes les plus r\u00e9cents \u00e0 votre demande. \u00c0 propos de cette opportuni",
+      "matched_keywords": [
+        "software intern (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months",
+      "company": "Bank of Montreal",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986017216?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$55,000\u2013$115,000",
+      "salary_min": 55000,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T05:26:55Z",
+      "description": "Application Deadline: 12/26/2026 Address: 100 King Street West Job Family Group: Data Analytics & Reporting Internship Start Date: The internship program begins on May 3rd 2027, and concludes on August 13th 2027 . Due to the structured nature of the program, onboarding activities, and cohort experience, candidates are expected to be available for the full internship term. Availability for the enti",
+      "matched_keywords": [
+        "AI intern (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Compliance Intern",
+      "company": "Zurich NA",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5987607905?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Internship",
+      "posted_date": "2026-12-03T05:05:15Z",
+      "description": "Compliance Intern 138704 The Opportunity Are you looking for a caring, collaborative, values-driven workplace with inspiring teammates and leaders? Do you have the ambition and desire to be the best and thrive at the most impactful global insurance provider in the world? Are you interested in Compliance, SharePoint and AI? Look no further than Zurich Canada. Join Zurich Canada's Compliance team an",
+      "matched_keywords": [
+        "AI intern (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "Bilingual Call Centre Agent",
+      "company": "Brinks",
+      "location": "Etobicoke, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/5986424702?se=9FsMLyPv8RGkocUi1idLvQ&utm_medium=api&utm_source=faa80cd6&v=276436B26BA303FB078B07DE938B4845D188A9D1",
+      "source": "adzuna",
+      "salary": "$59,488\u2013$59,488",
+      "salary_min": 59488,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T10:40:22Z",
+      "description": "About the job About the Role The Brink\u2019s National Client Services (BNCS) team is committed to putting customers at the center of everything we do while delivering a best-in-class customer experience. We are looking for customer-focused professionals who enjoy solving problems, providing effective solutions, and working in a fast-paced environment. If you thrive on helping others and collaborating ",
+      "matched_keywords": [
+        "customer service representative (partial)"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "Bilingual Call Centre Agent",
+      "company": "Brinks",
+      "location": "Etobicoke, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/5986424702?se=AB1iLyPv8RGIzMT7mpxZzQ&utm_medium=api&utm_source=faa80cd6&v=276436B26BA303FB078B07DE938B4845D188A9D1",
+      "source": "adzuna",
+      "salary": "$59,488\u2013$59,488",
+      "salary_min": 59488,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T10:40:22Z",
+      "description": "About the job About the Role The Brink\u2019s National Client Services (BNCS) team is committed to putting customers at the center of everything we do while delivering a best-in-class customer experience. We are looking for customer-focused professionals who enjoy solving problems, providing effective solutions, and working in a fast-paced environment. If you thrive on helping others and collaborating ",
+      "matched_keywords": [
+        "customer service representative (partial)"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "RQ11331- Application Support Specialist \u2013 Intermediate",
+      "company": "Spareminds Consulting Services Inc.",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986297127?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T08:19:27Z",
+      "description": "Application Support Specialist \u2013 Intermediate (Bilingual) Location: Toronto, ON (315 Front Street, 11th Floor) Work Arrangement: 100% Onsite (5 days per week) Contract Duration: September 1, 2026 \u2013 May 10, 2027 (277 business days, with option for 1 extension) Number of Openings: 4 Client: Community Services Cluster (Ministry of Public and Business Service Delivery and Procurement) Reference / Requ",
+      "matched_keywords": [
+        "IT support (partial)"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "Bilingual Call Centre Agent",
+      "company": "Brinks",
+      "location": "Etobicoke, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/5986424702?se=LlG0LyPv8RGm_uTL9LXbyg&utm_medium=api&utm_source=faa80cd6&v=276436B26BA303FB078B07DE938B4845D188A9D1",
+      "source": "adzuna",
+      "salary": "$59,488\u2013$59,488",
+      "salary_min": 59488,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T10:40:22Z",
+      "description": "About the job About the Role The Brink\u2019s National Client Services (BNCS) team is committed to putting customers at the center of everything we do while delivering a best-in-class customer experience. We are looking for customer-focused professionals who enjoy solving problems, providing effective solutions, and working in a fast-paced environment. If you thrive on helping others and collaborating ",
+      "matched_keywords": [
+        "customer service representative (partial)"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "Bilingual Call Centre Agent",
+      "company": "Brinks",
+      "location": "Etobicoke, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/5986424702?se=6nwSMCPv8RGteZb5EiT1Gg&utm_medium=api&utm_source=faa80cd6&v=276436B26BA303FB078B07DE938B4845D188A9D1",
+      "source": "adzuna",
+      "salary": "$59,488\u2013$59,488",
+      "salary_min": 59488,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T10:40:22Z",
+      "description": "About the job About the Role The Brink\u2019s National Client Services (BNCS) team is committed to putting customers at the center of everything we do while delivering a best-in-class customer experience. We are looking for customer-focused professionals who enjoy solving problems, providing effective solutions, and working in a fast-paced environment. If you thrive on helping others and collaborating ",
+      "matched_keywords": [
+        "customer service representative (partial)"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "IT and AV Support Technician Backfill Resource",
+      "company": "Sky Systems, Inc",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/5986351756?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-02T09:03:21Z",
+      "description": "Job Description Job Description \\n Position: IT and AV Support Technician Backup / Backfill Resource \\n Job Type: Part- time/ On-Need \\n Engagement: Long-Term Contract \\n\\n Role Overview \\n\\n The IT and AV Support Technician will provide backup coverage for the primary Resident Engineer during periods of planned or unplanned leave. The technician will be responsible for ensuring continuity of onsi",
+      "matched_keywords": [
+        "IT support (partial)"
       ]
     },
     {
@@ -1178,7 +1623,7 @@
       "title": "Field Service & Installation Technician - Toronto, ON",
       "company": "Austco",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5972884065?se=YAdtXzXu8RGmp-RlV4Co-g&utm_medium=api&utm_source=faa80cd6&v=013B7BF7F72204987DE0ABC0A3CDAC12DB57E2BF",
+      "url": "https://www.adzuna.ca/land/ad/5972884065?se=svwZMSPv8RGIzMT7mpxZzQ&utm_medium=api&utm_source=faa80cd6&v=013B7BF7F72204987DE0ABC0A3CDAC12DB57E2BF",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1190,124 +1635,11 @@
       ]
     },
     {
-      "score": 16,
-      "title": "Job Title: Design Engineer - Commercial Window Design (Fenestration)",
-      "company": "Engineering Search Firm Inc",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5976170240?se=PkjmXTXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=AC7924543016D7620F145D45ECB738A20901BFD2",
-      "source": "adzuna",
-      "salary": "$100,000\u2013$130,000",
-      "salary_min": 100000,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-23T09:11:11Z",
-      "description": "Job Description Job Description \\n \\n We are seeking a skilled and detail-oriented Mechanical Engineer with experience in commercial window (fenestration) design. The ideal candidate will have strong proficiency in AutoCAD, a solid understanding of building envelope systems, and in-depth knowledge of applicable building codes and standards. This role involves designing, analyzing, and optimizing w",
-      "matched_keywords": [
-        "AI",
-        "STEM"
-      ]
-    },
-    {
-      "score": 16,
-      "title": "Job Title: Design Engineer - Commercial Window Design (Fenestration)",
-      "company": "Engineering Search Firm Inc",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5976170240?se=Pi0uXjXu8RGTPshBeuvjLQ&utm_medium=api&utm_source=faa80cd6&v=AC7924543016D7620F145D45ECB738A20901BFD2",
-      "source": "adzuna",
-      "salary": "$100,000\u2013$130,000",
-      "salary_min": 100000,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-23T09:11:11Z",
-      "description": "Job Description Job Description \\n \\n We are seeking a skilled and detail-oriented Mechanical Engineer with experience in commercial window (fenestration) design. The ideal candidate will have strong proficiency in AutoCAD, a solid understanding of building envelope systems, and in-depth knowledge of applicable building codes and standards. This role involves designing, analyzing, and optimizing w",
-      "matched_keywords": [
-        "AI",
-        "STEM"
-      ]
-    },
-    {
-      "score": 16,
-      "title": "Job Title: Design Engineer - Commercial Window Design (Fenestration)",
-      "company": "Engineering Search Firm Inc",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5976170240?se=HGh0XjXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=AC7924543016D7620F145D45ECB738A20901BFD2",
-      "source": "adzuna",
-      "salary": "$100,000\u2013$130,000",
-      "salary_min": 100000,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-23T09:11:11Z",
-      "description": "Job Description Job Description \\n \\n We are seeking a skilled and detail-oriented Mechanical Engineer with experience in commercial window (fenestration) design. The ideal candidate will have strong proficiency in AutoCAD, a solid understanding of building envelope systems, and in-depth knowledge of applicable building codes and standards. This role involves designing, analyzing, and optimizing w",
-      "matched_keywords": [
-        "AI",
-        "STEM"
-      ]
-    },
-    {
-      "score": 16,
-      "title": "Job Title: Design Engineer - Commercial Window Design (Fenestration)",
-      "company": "Engineering Search Firm Inc",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5976170240?se=IuapXjXu8RGcKPwAAL_ZKg&utm_medium=api&utm_source=faa80cd6&v=AC7924543016D7620F145D45ECB738A20901BFD2",
-      "source": "adzuna",
-      "salary": "$100,000\u2013$130,000",
-      "salary_min": 100000,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-23T09:11:11Z",
-      "description": "Job Description Job Description \\n \\n We are seeking a skilled and detail-oriented Mechanical Engineer with experience in commercial window (fenestration) design. The ideal candidate will have strong proficiency in AutoCAD, a solid understanding of building envelope systems, and in-depth knowledge of applicable building codes and standards. This role involves designing, analyzing, and optimizing w",
-      "matched_keywords": [
-        "AI",
-        "STEM"
-      ]
-    },
-    {
-      "score": 16,
-      "title": "Software Development Engineer, AWS AppSync",
-      "company": "Amazon",
-      "location": "Greater Vancouver, British Columbia",
-      "url": "https://www.adzuna.ca/details/5971439350?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-11-19T04:34:20Z",
-      "description": "Description Do you enjoy working on distributed systems and solving problems of scale, availability, and low latency? Are you interested in building a large-scale distributed system that serves API traffic for applications around the world and stays seamless as traffic scales and infrastructure conditions change? If so, then come join the AWS AppSync team. AWS AppSync is a fully managed, serverles",
-      "matched_keywords": [
-        "AI",
-        "STEM"
-      ]
-    },
-    {
       "score": 10,
       "title": "Mechanical Design Engineer - Power Transformers",
       "company": "Northern Transformer",
       "location": "Maple, York region",
-      "url": "https://www.adzuna.ca/land/ad/5982630446?se=PkjmXTXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=54389F875D547DDDE1DC4C3D07C8595375345E2A",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Full-time",
-      "posted_date": "2026-11-29T08:12:49Z",
-      "description": "Job Description Job Description \\n \\n Mechanical Design Engineer \u2013 Power Transformers \\n \\n Company: Northern Transformer Corporation \\n Location: Maple, ON and/or Innisfil, ON \\n Job Type: Full-Time, Permanent \\n Department: Engineering \\n Salary: $80,000 - $115,000 (based on experience) \\n \\n About Northern Transformer \\n Northern Transformer Corporation is a Canadian-owned, fast-growing manufac",
-      "matched_keywords": []
-    },
-    {
-      "score": 10,
-      "title": "Contract Compliance Specialist",
-      "company": "Ontario Northland",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/5985433925?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-01T18:48:23Z",
-      "description": "POSITION: Contract Compliance Specialist REPORTS TO: Director, Business Process DEPARTMENT: Business Process LOCATION: Toronto REFERENCE: 400-172-27 SALARY: $83,538 - $98,280 WHO WE ARE: Ontario Northland Transportation Commission (ONTC) is an Agency of the Province of Ontario that provides efficient and vital transportation services. We are a modern, forward-thinking organization focused on provi",
-      "matched_keywords": []
-    },
-    {
-      "score": 10,
-      "title": "Mechanical Design Engineer - Power Transformers",
-      "company": "Northern Transformer",
-      "location": "Maple, York region",
-      "url": "https://www.adzuna.ca/land/ad/5982630446?se=Pi0uXjXu8RGTPshBeuvjLQ&utm_medium=api&utm_source=faa80cd6&v=54389F875D547DDDE1DC4C3D07C8595375345E2A",
+      "url": "https://www.adzuna.ca/land/ad/5982630446?se=9FsMLyPv8RGkocUi1idLvQ&utm_medium=api&utm_source=faa80cd6&v=54389F875D547DDDE1DC4C3D07C8595375345E2A",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1321,7 +1653,21 @@
       "title": "Mechanical Design Engineer - Power Transformers",
       "company": "Northern Transformer",
       "location": "Maple, York region",
-      "url": "https://www.adzuna.ca/land/ad/5982630446?se=HGh0XjXu8RG3RbZPCl6F1Q&utm_medium=api&utm_source=faa80cd6&v=54389F875D547DDDE1DC4C3D07C8595375345E2A",
+      "url": "https://www.adzuna.ca/land/ad/5982630446?se=AB1iLyPv8RGIzMT7mpxZzQ&utm_medium=api&utm_source=faa80cd6&v=54389F875D547DDDE1DC4C3D07C8595375345E2A",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-11-29T08:12:49Z",
+      "description": "Job Description Job Description \\n \\n Mechanical Design Engineer \u2013 Power Transformers \\n \\n Company: Northern Transformer Corporation \\n Location: Maple, ON and/or Innisfil, ON \\n Job Type: Full-Time, Permanent \\n Department: Engineering \\n Salary: $80,000 - $115,000 (based on experience) \\n \\n About Northern Transformer \\n Northern Transformer Corporation is a Canadian-owned, fast-growing manufac",
+      "matched_keywords": []
+    },
+    {
+      "score": 10,
+      "title": "Mechanical Design Engineer - Power Transformers",
+      "company": "Northern Transformer",
+      "location": "Maple, York region",
+      "url": "https://www.adzuna.ca/land/ad/5982630446?se=LlG0LyPv8RGm_uTL9LXbyg&utm_medium=api&utm_source=faa80cd6&v=54389F875D547DDDE1DC4C3D07C8595375345E2A",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
