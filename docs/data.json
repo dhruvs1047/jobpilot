@@ -1,33 +1,13 @@
 {
-  "generated_at": "2026-12-16T05:28+00:00",
-  "count": 67,
+  "generated_at": "2026-12-16T20:42+00:00",
+  "count": 68,
   "jobs": [
-    {
-      "score": 87,
-      "title": "Customer Service Representative",
-      "company": "Manitoulin Group of Companies",
-      "location": "Gore Bay, Manitoulin",
-      "url": "https://www.adzuna.ca/details/6004792893?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-15T02:52:26Z",
-      "description": "Job Description Assisting customers with all their inquiries via phone/email/chat ie tracing/tracking requests Scheduling & confirming pick up's Follow up on interline requested pick up's Co-ordinating with other departments/terminals to ensure customer's requirements are being met Assisting sales This is a remote position reporting to the Head Office in Gore Bay Work Hours: Monday - Friday: 13:30",
-      "matched_keywords": [
-        "customer service representative",
-        "AI",
-        "customer service",
-        "sales",
-        "scheduling"
-      ]
-    },
     {
       "score": 84,
       "title": "Credit Card Sales Associate",
       "company": "Kognitive Sales Solutions",
       "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/land/ad/5993735564?se=nPIa-RD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=241C21645A0ED59566D17AA0921EEBB0A08D07AF",
+      "url": "https://www.adzuna.ca/land/ad/5993735564?se=8njRaJD58RGl7Jk4ruVApA&utm_medium=api&utm_source=faa80cd6&v=241C21645A0ED59566D17AA0921EEBB0A08D07AF",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -46,7 +26,7 @@
       "title": "Administrative Assistant/Receptionist (Part-Time, Weekends)",
       "company": "Reena",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/6004912344?se=NgRQ-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
+      "url": "https://www.adzuna.ca/land/ad/6004912344?se=QExOa5D58RG8CKkJbp3zTg&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
       "source": "adzuna",
       "salary": "$37,440\u2013$37,440",
       "salary_min": 37440,
@@ -65,7 +45,7 @@
       "title": "Administrative Assistant/Receptionist (Part-Time, Weekends)",
       "company": "Reena",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/6004912344?se=UseO-hD58RGB_ojapJDCLA&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
+      "url": "https://www.adzuna.ca/land/ad/6004912344?se=6r69a5D58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
       "source": "adzuna",
       "salary": "$37,440\u2013$37,440",
       "salary_min": 37440,
@@ -84,7 +64,7 @@
       "title": "Administrative Assistant/Receptionist (Part-Time, Weekends)",
       "company": "Reena",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/6004912344?se=Jr_M-hD58RGrdLAY06JkXg&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
+      "url": "https://www.adzuna.ca/land/ad/6004912344?se=YkEObJD58RGdMLHS8Wu_gw&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
       "source": "adzuna",
       "salary": "$37,440\u2013$37,440",
       "salary_min": 37440,
@@ -103,7 +83,7 @@
       "title": "Administrative Assistant/Receptionist (Part-Time, Weekends)",
       "company": "Reena",
       "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/6004912344?se=xBpB-xD58RGpmcPRPAgy-A&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
+      "url": "https://www.adzuna.ca/land/ad/6004912344?se=vrHSbJD58RGPc_XzyBVRNw&utm_medium=api&utm_source=faa80cd6&v=008AF8F8DEA03F0B05061E2492CA8A0496A482D1",
       "source": "adzuna",
       "salary": "$37,440\u2013$37,440",
       "salary_min": 37440,
@@ -115,60 +95,42 @@
         "AI",
         "STEM",
         "administrative"
+      ]
+    },
+    {
+      "score": 81,
+      "title": "IT Support Analyst",
+      "company": "Nature's Path Foods",
+      "location": "Richmond, Greater Vancouver",
+      "url": "https://www.adzuna.ca/details/6006344312?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-16T07:54:56Z",
+      "description": "What You'll Do Provide Tier 1 and Tier 2 technical support for hardware, software, network and system-related issues. Troubleshoot and resolve technical problems remotely and in person. Install, configure and maintain computers, software, printers and other IT equipment. Support Microsoft 365, Azure, Active Directory, Windows and macOS environments. Manage IT support tickets, ensuring timely resol",
+      "matched_keywords": [
+        "technical support",
+        "AI",
+        "STEM"
       ]
     },
     {
       "score": 81,
       "title": "Sales Associate",
-      "company": "EssilorLuxottica Group",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/details/5999154669?utm_medium=api&utm_source=faa80cd6",
+      "company": "Laura",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/6006201755?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Contract",
-      "posted_date": "2026-12-11T02:02:07Z",
-      "description": "Requisition ID: 955191 Store  : 00B051 Vaughn Mills ON Position: Seasonal/Temporary Total Rewards: Benefits/Incentive Information If you\u2019ve worn a pair of glasses, we\u2019ve already met. We are a global leader in the design, manufacture, and distribution of ophthalmic lenses, frames, and sunglasses. We offer our industry stakeholders in over 150 countries access to a global platform of high-quality vi",
+      "posted_date": "2026-12-16T05:49:41Z",
+      "description": "Sales Associate Reports to: Store Manager Department: Operations Role Summary The Laura Canada Sales Associate provides exemplary customer service to every client, has strong fashion awareness, is knowledgeable about our product and develops long-term relationships with customers. Critical Functions 1. Customer Service Provides exemplary customer service by following the Laura Canada service stand",
       "matched_keywords": [
         "sales associate",
-        "AI",
+        "customer service",
         "sales"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Administrative Assistant",
-      "company": "Savard Personnel Group",
-      "location": "Saint John, Saint John region",
-      "url": "https://www.adzuna.ca/details/6004605623?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-14T23:47:09Z",
-      "description": "Job Description Job Description Administrative Assistant \u2013 Up to $22/HR \u2013 Saint John, NB Join SAVARD Personnel Group - where your skills are valued! We are looking for an organized, adaptable, and motivated Administrative Assistant to support daily branch operations and corporate administrative functions. This is primarily a remote position for candidates based in Saint John, New Brunswick, involv",
-      "matched_keywords": [
-        "administrative assistant",
-        "AI",
-        "administrative"
-      ]
-    },
-    {
-      "score": 81,
-      "title": "Insurance Customer Service Representative",
-      "company": "Ashish Kalia - Desjardins Insurance Agent",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/6005500404?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": "$40,000\u2013$50,000",
-      "salary_min": 40000,
-      "job_type": "Full-time",
-      "posted_date": "2026-12-15T17:53:18Z",
-      "description": "Job Description Job Description Insurance Customer Service Representative- Desjardins Agent Team Member Location: 28 Sousa Mendes St, 2nd Floor, Toronto, ON Work arrangement: Full-time, in-office. Daily attendance at our Toronto office is required; this is not a remote or hybrid role. Compensation: $40,000\u2013$50,000 annual base salary plus commission, depending on relevant experience, licensing, and",
-      "matched_keywords": [
-        "customer service representative",
-        "AI",
-        "customer service"
       ]
     },
     {
@@ -176,13 +138,13 @@
       "title": "YMCA Event - Brand Ambassador - Square One",
       "company": "Match Retail",
       "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/6004914848?utm_medium=api&utm_source=faa80cd6",
+      "url": "https://www.adzuna.ca/details/6006344296?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$52,000\u2013$52,000",
-      "salary_min": 52000,
+      "salary": null,
+      "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-15T05:49:36Z",
-      "description": "Job Description Job Description Overview Brand Ambassador - YMCA Location: Mississauga, ON Schedule: Dec 18 to Dec 27, 2026 (12pm - 9pm) Salary: $25/hr We are actively hiring for this position! About Match Retail At Match Retail, we are leaders in sales execution, merchandising, and brand activation for the world\u2019s largest consumer packaged goods (CPG) brands. We collaborate with leading organizat",
+      "posted_date": "2026-12-16T07:54:56Z",
+      "description": "Overview Brand Ambassador - YMCA Location: Mississauga, ON Schedule: Dec 18 to Dec 27, 2026 (12pm - 9pm) Salary: $25/hr We are actively hiring for this position! About Match Retail At Match Retail, we are leaders in sales execution, merchandising, and brand activation for the world\u2019s largest consumer packaged goods (CPG) brands. We collaborate with leading organizations to drive measurable in-stor",
       "matched_keywords": [
         "brand ambassador",
         "AI",
@@ -191,208 +153,124 @@
     },
     {
       "score": 78,
-      "title": "IT Support Analyst (Level 1)",
-      "company": "BALANCED+ INC",
-      "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/6004606637?utm_medium=api&utm_source=faa80cd6",
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Brampton, Peel region",
+      "url": "https://www.adzuna.ca/land/ad/5996587848?se=8njRaJD58RGl7Jk4ruVApA&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
       "source": "adzuna",
-      "salary": "$50,000\u2013$70,000",
-      "salary_min": 50000,
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:44:56Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 78,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Brampton, Peel region",
+      "url": "https://www.adzuna.ca/land/ad/5996587848?se=9EM7aZD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:44:56Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 78,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Brampton, Peel region",
+      "url": "https://www.adzuna.ca/land/ad/5996587848?se=QCjiaZD58RGPc_XzyBVRNw&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:44:56Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 78,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Brampton, Peel region",
+      "url": "https://www.adzuna.ca/land/ad/5996587848?se=XMNwapD58RGPc_XzyBVRNw&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:44:56Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 78,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Brampton, Peel region",
+      "url": "https://www.adzuna.ca/land/ad/5996587848?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:44:56Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 59,
+      "title": "Receptionist and Administrative Assistant",
+      "company": "Tippet Rishardson",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/6005844981?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$38,480\u2013$52,000",
+      "salary_min": 38480,
       "job_type": "Not specified",
-      "posted_date": "2026-12-14T23:49:21Z",
-      "description": "Job Description Job Description Job Title: IT Support Analyst Level 1 - (English and/or French Bi-Lingual) About This Job We are seeking a highly skilled IT Support Analyst \u2013 Level 1 (English and/or French Bi-Lingual) to join our consulting team at BALANCED IT Consulting. The IT Support Analyst L1 will be responsible for providing technical support to our clients, troubleshooting and resolving tec",
-      "matched_keywords": [
-        "technical support",
-        "STEM"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/land/ad/5996587848?se=nPIa-RD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-09T17:44:56Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/6004842260?se=nPIa-RD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=CA96309C4A14C05796D8D9A10E19268E2AD07B52",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-15T04:08:26Z",
-      "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/land/ad/5996587848?se=fmhZ-RD58RGqHfzX757Zeg&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-09T17:44:56Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/6004842260?se=fmhZ-RD58RGqHfzX757Zeg&utm_medium=api&utm_source=faa80cd6&v=CA96309C4A14C05796D8D9A10E19268E2AD07B52",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-15T04:08:26Z",
-      "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/land/ad/5996587848?se=QL6b-RD58RG5bK-i6wAoLA&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-09T17:44:56Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Vans: Seasonal Sales Associate - Vaughan Mills",
-      "company": "VF Corporation",
-      "location": "Vaughan, York region",
-      "url": "https://www.adzuna.ca/land/ad/6004842260?se=QL6b-RD58RG5bK-i6wAoLA&utm_medium=api&utm_source=faa80cd6&v=CA96309C4A14C05796D8D9A10E19268E2AD07B52",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-15T04:08:26Z",
-      "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/land/ad/5996587848?se=SPfS-RD58RGrdLAY06JkXg&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-09T17:44:56Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Brampton, Peel region",
-      "url": "https://www.adzuna.ca/land/ad/5996587848?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=34EE827E0F0678CCF548E81B66AA338464069AAB",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-09T17:44:56Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 78,
-      "title": "Administrative Assistant, Legal",
-      "company": "Canada Immigration Consulting Ltd.",
-      "location": "East York, Toronto",
-      "url": "https://www.adzuna.ca/details/5998159609?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": "$36,608\u2013$38,480",
-      "salary_min": 36608,
-      "job_type": "Full-time",
-      "posted_date": "2026-12-10T12:05:14Z",
-      "description": "Administrative Assistant, Legal Canada Immigration Consulting Ltd. Location 2050 Sheppard Avenue East North York, ON Salary 17.60 to 18.50 hourly (To be negotiated) / 32.5 hours per week Minimum wage is guaranteed Full time Starts as soon as possible Languages English Education Bachelor's degree Experience 7 months to less than 1 year Work must be completed at the physical Location. There is no op",
+      "posted_date": "2026-12-15T23:46:26Z",
+      "description": "Job Description Job Description Specific Responsibilities: Receptionist \uf0b7 Answer all incoming phone calls, take messages, and redirect calls as required. \uf0b7 Answer incoming sales calls and emails and provide administrative support as needed. \uf0b7 Greet all customers and visitors in a professional and welcoming manner. \uf0b7 Ensure all clients sign in upon arrival and departure. \uf0b7 Offer and provide refresh",
       "matched_keywords": [
         "administrative assistant",
+        "AI",
+        "sales",
         "administrative"
       ]
     },
     {
       "score": 56,
-      "title": "Timberland: Seasonal Sales Associate - Toronto Premium Outlets",
-      "company": "VF Corporation",
-      "location": "Halton Hills, Halton",
-      "url": "https://www.adzuna.ca/land/ad/6004842247?se=nPIa-RD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=375E840DF63271AE49E798902BF5D2507FC08140",
+      "title": "IT Support Analyst",
+      "company": "Salit Steel",
+      "location": "Welland, Niagara",
+      "url": "https://www.adzuna.ca/details/6006193853?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-15T04:08:26Z",
-      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
+      "posted_date": "2026-12-16T05:42:11Z",
+      "description": "Position Summary The IT Support Analyst is responsible for providing reliable, high-quality technical support solutions across Salit Steel information systems. Serving as the primary first point of contact for IT support, this role supports end-users, mobile devices, desktop devices, network infrastructure, and business applications while maintaining timely incident resolution, user access provisi",
       "matched_keywords": [
-        "sales associate",
+        "technical support",
         "AI",
-        "sales"
-      ]
-    },
-    {
-      "score": 56,
-      "title": "Timberland: Seasonal Sales Associate - Toronto Premium Outlets",
-      "company": "VF Corporation",
-      "location": "Halton Hills, Halton",
-      "url": "https://www.adzuna.ca/land/ad/6004842247?se=SPfS-RD58RGrdLAY06JkXg&utm_medium=api&utm_source=faa80cd6&v=375E840DF63271AE49E798902BF5D2507FC08140",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-15T04:08:26Z",
-      "description": "At Timberland, we're a force of nature. We're a team that steps outside, works hard together, and moves the world forward. The brand is widely recognized as the arbiter of boot culture. With a rich heritage of craftsmanship and an eye toward the future, Timberland has a decades-long commitment to make products responsibly, protect the outdoors, and build community. So, before we get to the job det",
-      "matched_keywords": [
-        "sales associate",
-        "AI",
-        "sales"
+        "STEM"
       ]
     },
     {
@@ -400,7 +278,7 @@
       "title": "Sales Associate",
       "company": "Kognitive Sales Solutions",
       "location": "Kitchener, Waterloo region",
-      "url": "https://www.adzuna.ca/land/ad/6004909717?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=67352AB1B28E73BF497556B173CB30EBD851363E",
+      "url": "https://www.adzuna.ca/land/ad/6004909717?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=67352AB1B28E73BF497556B173CB30EBD851363E",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -418,7 +296,7 @@
       "title": "Sales Associates",
       "company": "Kognitive Sales Solutions",
       "location": "Windsor, Essex region",
-      "url": "https://www.adzuna.ca/land/ad/6004909706?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=8981E1462CE4A27AEC229BA3DCFF72E71196588C",
+      "url": "https://www.adzuna.ca/land/ad/6004909706?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=8981E1462CE4A27AEC229BA3DCFF72E71196588C",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -436,7 +314,7 @@
       "title": "Sales Associates",
       "company": "TiKi Tax",
       "location": "Vancouver, Greater Vancouver",
-      "url": "https://www.adzuna.ca/land/ad/5995031707?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=25E4472C9CD71D1F18D5BAD2CB44FC27BC0D9D15",
+      "url": "https://www.adzuna.ca/land/ad/5995031707?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=25E4472C9CD71D1F18D5BAD2CB44FC27BC0D9D15",
       "source": "adzuna",
       "salary": "$45,000\u2013$70,000",
       "salary_min": 45000,
@@ -451,16 +329,16 @@
     },
     {
       "score": 56,
-      "title": "Administrative Assistant-Operations",
-      "company": "Circle of Care",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/6002378290?utm_medium=api&utm_source=faa80cd6",
+      "title": "Administrative Assistant",
+      "company": "Arsenault Bros.",
+      "location": "Dieppe, Westmorland",
+      "url": "https://www.adzuna.ca/details/6006202819?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$39,000\u2013$47,000",
-      "salary_min": 39000,
+      "salary": null,
+      "salary_min": null,
       "job_type": "Full-time",
-      "posted_date": "2026-12-13T05:34:43Z",
-      "description": "Job Description The Administrative Assistant is responsible for supporting the operational success of providing client-centered care, including referral management for all contracted services, creating new client files and processing referrals, ensuring accuracy of the electronic client record, liaising with community partners and funders, providing support with billing and financial reports as we",
+      "posted_date": "2026-12-16T05:50:12Z",
+      "description": "Job Description Job Description Administrative Assistant Full-Time | Dieppe, New Brunswick Arsenault Bros. Construction is seeking an organized and dependable Administrative Assistant to join our team. This position plays an important role in supporting daily office operations, providing administrative assistance across multiple departments, and ensuring a professional and welcoming office environ",
       "matched_keywords": [
         "administrative assistant",
         "AI",
@@ -469,105 +347,54 @@
     },
     {
       "score": 56,
-      "title": "Executive & Administrative Assistant",
-      "company": "Technical Management Group",
-      "location": "Berczy Park, City of Toronto",
-      "url": "https://www.adzuna.ca/details/6001036190?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": "$50,000\u2013$55,000",
-      "salary_min": 50000,
-      "job_type": "Contract",
-      "posted_date": "2026-12-12T05:44:46Z",
-      "description": "General Accountability and Summary Reporting to the President and based in the Toronto Corporate Office, the Executive Assistant provides confidential executive and administrative support to the President, with functional support to the Vice President, Corporate Development and Group Managers, including delivery leadership in the United States. The role helps leadership focus on clients, business ",
-      "matched_keywords": [
-        "administrative assistant",
-        "leadership",
-        "administrative"
-      ]
-    },
-    {
-      "score": 56,
-      "title": "Administrative Assistant",
-      "company": "Dexterra Group",
-      "location": "Edmonton, Edmonton region",
-      "url": "https://www.adzuna.ca/details/6004793030?utm_medium=api&utm_source=faa80cd6",
+      "title": "Customer Service Representative",
+      "company": "Farm Boy Inc.",
+      "location": "Kingston, Lennox and Addington",
+      "url": "https://www.adzuna.ca/details/6006048052?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-15T02:52:26Z",
-      "description": "Job Description WHAT'S THE JOB? The Administrative Assistant will be required to perform an array of administrative duties including clerical and receptionist duties. Reporting to the Director of Operational Support this role is an integral part of maintaining office operations in the Edmonton Office. The Administrative Assistant is the gatekeeper for all Office Operations including communication ",
+      "posted_date": "2026-12-16T02:53:46Z",
+      "description": "Job Description Be part of what makes us different. You\u2019ll help create the welcoming, fresh shopping experience Farm Boy is known for by delivering outstanding customer service and keeping our department looking its best. With an eye for detail and a passion for teamwork, you\u2019ll ensure products are displayed beautifully and customers feel supported every step of their visit. Here are some of the o",
       "matched_keywords": [
-        "administrative assistant",
+        "customer service representative",
         "AI",
-        "administrative"
+        "customer service"
+      ]
+    },
+    {
+      "score": 56,
+      "title": "Customer Service Representative",
+      "company": "Oldcastle BuildingEnvelope",
+      "location": "Calgary, Calgary region",
+      "url": "https://www.adzuna.ca/details/5985993814?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$45,760\u2013$52,000",
+      "salary_min": 45760,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-02T05:12:13Z",
+      "description": "Come Join Us! From apartments in New York to hospitals and stadiums in Dallas, libraries at prestigious universities to creating modern retail experiences, our teams contribute architectural glass and building products to projects that shape the way people live, work, heal, learn, and play. At OBE, the work of our employees truly matters. With over 6,500 employees, we operate more than 80 manufact",
+      "matched_keywords": [
+        "customer service representative",
+        "AI",
+        "customer service"
       ]
     },
     {
       "score": 55,
-      "title": "IT On-Site Support Technician",
-      "company": "WSP",
-      "location": "Mississauga, Peel region",
-      "url": "https://www.adzuna.ca/details/6004908076?utm_medium=api&utm_source=faa80cd6",
+      "title": "IT Assistant",
+      "company": "Ben Machine Products",
+      "location": "Vaughan, York region",
+      "url": "https://www.adzuna.ca/details/6006459805?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": "$78,800\u2013$104,700",
-      "salary_min": 78800,
-      "job_type": "Full-time",
-      "posted_date": "2026-12-15T05:37:37Z",
-      "description": "Description What if you could redefine what's possible? With us, you can. You want Purpose. Growth. Opportunity. People who get it. We are the home of ambitious, passionate, and innovative world shapers. With an unmatched breadth and depth of engineering, advisory and science-based expertise, our global minds unite to power local solutions. We are pathfinders and impact makers. We are Visioneers .",
-      "matched_keywords": [
-        "IT support (partial)"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sr. IT Support Analyst, TD Securities",
-      "company": "TD Bank",
-      "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/6004852154?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Full-time",
-      "posted_date": "2026-12-15T04:43:54Z",
-      "description": "Onsite Toronto, Ontario Full time R_1526363 Work Location: Toronto, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD This role is eligible for a discretionary variable compensation award that considers business and individual performance. TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opport",
-      "matched_keywords": [
-        "IT support",
-        "AI"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "IT Support Technician, NorthernTel",
-      "company": "Bell",
-      "location": "Timmins, Cochrane region",
-      "url": "https://www.adzuna.ca/details/5990455812?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
+      "salary": "$37,440\u2013$37,440",
+      "salary_min": 37440,
       "job_type": "Not specified",
-      "posted_date": "2026-12-04T23:16:08Z",
-      "description": "Req Id: 433330 Connection is everything. It drives us to innovate, explore, and stay close to what matters to us most. At Bell, we\u2019re building a more connected future through world-class networks, AI-powered solutions, and digital experiences that elevate how people live, work, and play every day. We believe in empowering people. That\u2019s why we equip our teams with cutting-edge technology, AI tools",
+      "posted_date": "2026-12-16T08:25:34Z",
+      "description": "Ben Machine Products is a Canadian leader in defense and aerospace manufacturing. Founded in 1973, we have a strong, vibrant workforce of over 210 people. Our services include sophisticated 3, 4 and 5-axis CNC machining, precision sheet metal fabrication, mechanical sub-assembly and various finishing services. Our customer list is a who's who of the Canadian and American defense industry. Consider",
       "matched_keywords": [
-        "IT support",
-        "AI"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Senior IT Support Analyst",
-      "company": "TD Bank",
-      "location": "Canada",
-      "url": "https://www.adzuna.ca/details/5990955409?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": "$81,600\u2013$115,200",
-      "salary_min": 81600,
-      "job_type": "Full-time",
-      "posted_date": "2026-12-05T05:31:44Z",
-      "description": "Work Location: Mississauga, Ontario, Canada Hours: 37.5 Line of Business: Technology Solutions Pay Details: $81,600 - $115,200 CAD TD is committed to providing fair and equitable compensation opportunities to all colleagues. Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleag",
-      "matched_keywords": [
-        "IT support",
-        "AI"
+        "customer service representative (partial)"
       ]
     },
     {
@@ -575,7 +402,7 @@
       "title": "Sales Associate",
       "company": "Glentel",
       "location": "Newmarket, York region",
-      "url": "https://www.adzuna.ca/land/ad/5995439007?se=fmhZ-RD58RGqHfzX757Zeg&utm_medium=api&utm_source=faa80cd6&v=39F2E9F8DABE3201297C4E10F7992266F33F2E2B",
+      "url": "https://www.adzuna.ca/land/ad/5995439007?se=9EM7aZD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=39F2E9F8DABE3201297C4E10F7992266F33F2E2B",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -592,7 +419,7 @@
       "title": "Sales Associate",
       "company": "Glentel",
       "location": "Newmarket, York region",
-      "url": "https://www.adzuna.ca/land/ad/5995439007?se=QL6b-RD58RG5bK-i6wAoLA&utm_medium=api&utm_source=faa80cd6&v=39F2E9F8DABE3201297C4E10F7992266F33F2E2B",
+      "url": "https://www.adzuna.ca/land/ad/5995439007?se=QCjiaZD58RGPc_XzyBVRNw&utm_medium=api&utm_source=faa80cd6&v=39F2E9F8DABE3201297C4E10F7992266F33F2E2B",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -609,7 +436,7 @@
       "title": "Sales Associate",
       "company": "Glentel",
       "location": "Burlington, Halton",
-      "url": "https://www.adzuna.ca/land/ad/5995437657?se=SPfS-RD58RGrdLAY06JkXg&utm_medium=api&utm_source=faa80cd6&v=9F1C1B5E44BFAC2A847074D7A8F2C481ACE808D4",
+      "url": "https://www.adzuna.ca/land/ad/5995437657?se=XMNwapD58RGPc_XzyBVRNw&utm_medium=api&utm_source=faa80cd6&v=9F1C1B5E44BFAC2A847074D7A8F2C481ACE808D4",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -626,12 +453,12 @@
       "title": "Vans: Seasonal Sales Associate - Mapleview",
       "company": "VF Corporation",
       "location": "Burlington, Halton",
-      "url": "https://www.adzuna.ca/land/ad/6004842244?se=SPfS-RD58RGrdLAY06JkXg&utm_medium=api&utm_source=faa80cd6&v=918546907505592ACC1766F3DEDBF4CE901D4C30",
+      "url": "https://www.adzuna.ca/land/ad/6006141694?se=XMNwapD58RGPc_XzyBVRNw&utm_medium=api&utm_source=faa80cd6&v=E25D173CA1BC353FE69FB5B96B44F72107149BD7",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Not specified",
-      "posted_date": "2026-12-15T04:08:26Z",
+      "posted_date": "2026-12-16T05:15:13Z",
       "description": "Vans is the original brand rooted in the authentic lifestyle of skateboarding. We are driven by our mission to inspire and empower everyone to live \u201cOff The Wall\u201d \u2013 embracing the youthful spirit of freedom, non-conformity, and relentless progression. Yesterday's \u201cOff The Wall\u201d moment is today's new normal, and at Vans, we believe in constantly outdoing ourselves. Together with our communities acro",
       "matched_keywords": [
         "sales associate",
@@ -642,25 +469,8 @@
       "score": 53,
       "title": "Sales Associate",
       "company": "Glentel",
-      "location": "Vancouver, Greater Vancouver",
-      "url": "https://www.adzuna.ca/land/ad/5994435694?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=E89514C39DE892C6178DD03F76B2C71396D5FCB7",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-08T05:37:32Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
       "location": "Burlington, Halton",
-      "url": "https://www.adzuna.ca/land/ad/5995437657?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=9F1C1B5E44BFAC2A847074D7A8F2C481ACE808D4",
+      "url": "https://www.adzuna.ca/land/ad/5995437657?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=9F1C1B5E44BFAC2A847074D7A8F2C481ACE808D4",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -676,13 +486,13 @@
       "score": 53,
       "title": "Sales Associate",
       "company": "Glentel",
-      "location": "Hamilton, Hamilton region",
-      "url": "https://www.adzuna.ca/land/ad/5989781890?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=2D979D491B33EE3C5F945DCB169E1EB46B9D5C65",
+      "location": "Vancouver, Greater Vancouver",
+      "url": "https://www.adzuna.ca/land/ad/5994435694?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=E89514C39DE892C6178DD03F76B2C71396D5FCB7",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Contract",
-      "posted_date": "2026-12-04T11:35:08Z",
+      "posted_date": "2026-12-08T05:37:32Z",
       "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
       "matched_keywords": [
         "sales associate",
@@ -693,13 +503,64 @@
       "score": 53,
       "title": "Sales Associate",
       "company": "Glentel",
-      "location": "Saint John, Saint John region",
-      "url": "https://www.adzuna.ca/land/ad/5989782177?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=290FA4C1A91A049A05DEF5860BAD20981EA44A06",
+      "location": "Hamilton, Hamilton region",
+      "url": "https://www.adzuna.ca/land/ad/5998996634?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=514639FF3D1554558FE507457CBD63B9819234BD",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Contract",
-      "posted_date": "2026-12-04T11:36:39Z",
+      "posted_date": "2026-12-10T23:38:14Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Victoria, Capital",
+      "url": "https://www.adzuna.ca/land/ad/6001665069?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=B44E08D13068EC901EE99311B8BFE348B24DB16B",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-12T17:47:23Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Abbotsford, Fraser Valley",
+      "url": "https://www.adzuna.ca/land/ad/5996586281?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=08CA71C2868C1D6EAE390BEEE317D95D18C61E48",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:43:50Z",
+      "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "London, Middlesex",
+      "url": "https://www.adzuna.ca/land/ad/5996577268?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=9514606A2EF8693BFCD6B9A7B90EE4C202772B52",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:38:29Z",
       "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
       "matched_keywords": [
         "sales associate",
@@ -711,7 +572,7 @@
       "title": "Sales Associate",
       "company": "Glentel",
       "location": "Waterloo, Waterloo region",
-      "url": "https://www.adzuna.ca/land/ad/5996577083?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=A27D2D27F6B739C8AFAFF96C988877CDA171CEBB",
+      "url": "https://www.adzuna.ca/land/ad/5996577083?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=A27D2D27F6B739C8AFAFF96C988877CDA171CEBB",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -728,7 +589,7 @@
       "title": "Sales Associate",
       "company": "Glentel",
       "location": "Dartmouth, Halifax region",
-      "url": "https://www.adzuna.ca/land/ad/5991542355?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=8CD912AB95FA5ED5EFC64540647A27BEFE1C7749",
+      "url": "https://www.adzuna.ca/land/ad/5991542355?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=8CD912AB95FA5ED5EFC64540647A27BEFE1C7749",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -744,47 +605,13 @@
       "score": 53,
       "title": "Sales Associate",
       "company": "Glentel",
-      "location": "Abbotsford, Fraser Valley",
-      "url": "https://www.adzuna.ca/land/ad/5996586281?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=08CA71C2868C1D6EAE390BEEE317D95D18C61E48",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-09T17:43:50Z",
-      "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Newmarket, York region",
-      "url": "https://www.adzuna.ca/land/ad/5995439007?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=39F2E9F8DABE3201297C4E10F7992266F33F2E2B",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-08T23:41:07Z",
-      "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
       "location": "Hamilton, Hamilton region",
-      "url": "https://www.adzuna.ca/land/ad/5996577033?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=2EC32800ED2DB9573EABF5711C3EB3C6B4269EE5",
+      "url": "https://www.adzuna.ca/land/ad/5989781890?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=2D979D491B33EE3C5F945DCB169E1EB46B9D5C65",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Contract",
-      "posted_date": "2026-12-09T17:36:53Z",
+      "posted_date": "2026-12-04T11:35:08Z",
       "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
       "matched_keywords": [
         "sales associate",
@@ -795,14 +622,14 @@
       "score": 53,
       "title": "Sales Associate",
       "company": "Glentel",
-      "location": "Burnaby, Greater Vancouver",
-      "url": "https://www.adzuna.ca/land/ad/5988668103?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=F30B7C1D8BBDBBA22950514E1CEA17A0C7139534",
+      "location": "Welland, Niagara",
+      "url": "https://www.adzuna.ca/land/ad/5989783261?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=C78FAFB288F4D1FCDDAB43C2DF23FF20F1960D22",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Contract",
-      "posted_date": "2026-12-03T17:34:45Z",
-      "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
+      "posted_date": "2026-12-04T11:37:34Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
       "matched_keywords": [
         "sales associate",
         "sales"
@@ -813,7 +640,7 @@
       "title": "Sales Associate",
       "company": "Glentel",
       "location": "Sarnia, Lake Hurron",
-      "url": "https://www.adzuna.ca/land/ad/5989781438?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=5459CB0902D661658D0CF7E868AD27B81B7F8162",
+      "url": "https://www.adzuna.ca/land/ad/5989781438?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=5459CB0902D661658D0CF7E868AD27B81B7F8162",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -829,8 +656,59 @@
       "score": 53,
       "title": "Sales Associate",
       "company": "Glentel",
+      "location": "Coquitlam, Greater Vancouver",
+      "url": "https://www.adzuna.ca/land/ad/6001662111?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=77ADC21DAF73B1DBAF52AF088217B22394498EBD",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-12T17:46:28Z",
+      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Burnaby, Greater Vancouver",
+      "url": "https://www.adzuna.ca/land/ad/5988668103?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=F30B7C1D8BBDBBA22950514E1CEA17A0C7139534",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-03T17:34:45Z",
+      "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Sales Associate",
+      "company": "Glentel",
+      "location": "Windsor, Essex region",
+      "url": "https://www.adzuna.ca/land/ad/5996587455?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=C93EBBBCA799761ACB79FEC77FC570ED91D7EA43",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Contract",
+      "posted_date": "2026-12-09T17:44:11Z",
+      "description": "Job Description Job Description At tbooth wireless , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment w",
+      "matched_keywords": [
+        "sales associate",
+        "sales"
+      ]
+    },
+    {
+      "score": 53,
+      "title": "Sales Associate",
+      "company": "Glentel",
       "location": "St. Catharines, Niagara",
-      "url": "https://www.adzuna.ca/land/ad/5986351562?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=5B7B9399FA21284ABFDFC6937CEAD291BC56C8BC",
+      "url": "https://www.adzuna.ca/land/ad/5986351562?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=5B7B9399FA21284ABFDFC6937CEAD291BC56C8BC",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -844,67 +722,16 @@
     },
     {
       "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Victoria, Capital",
-      "url": "https://www.adzuna.ca/land/ad/6001665069?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=B44E08D13068EC901EE99311B8BFE348B24DB16B",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-12T17:47:23Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Windsor, Essex region",
-      "url": "https://www.adzuna.ca/land/ad/5996577285?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=E247BA51CFD602DBCA0C520D0202BE68FA0ACA5B",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-09T17:38:35Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
-      "title": "Sales Associate",
-      "company": "Glentel",
-      "location": "Welland, Niagara",
-      "url": "https://www.adzuna.ca/land/ad/5989783261?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=C78FAFB288F4D1FCDDAB43C2DF23FF20F1960D22",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Contract",
-      "posted_date": "2026-12-04T11:37:34Z",
-      "description": "Job Description Job Description At WIRELESSWAVE , we bring the latest from Apple, Samsung, Google, and more to customers nationwide. Backed by Glentel Inc.- a billion-dollar company owned by Bell and Rogers- we're the go-to destination for choice and connectivity, and we\u2019re proud to be recognized as a Best Place to Work by HR Director Magazine. Join us in a rewarding, people-first environment wher",
-      "matched_keywords": [
-        "sales associate",
-        "sales"
-      ]
-    },
-    {
-      "score": 53,
       "title": "Customer Service Representative",
-      "company": "The Hertz Corporation",
-      "location": "Calgary, Calgary region",
-      "url": "https://www.adzuna.ca/details/5987593332?utm_medium=api&utm_source=faa80cd6",
+      "company": "Circle K Stores",
+      "location": "Canada",
+      "url": "https://www.adzuna.ca/details/6006195733?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Part-time",
-      "posted_date": "2026-12-03T04:56:54Z",
-      "description": "We are looking for a Part Time Customer Service Representative with a passion to drive customer satisfaction through providing outstanding service. If this is you and you're ready for your next destination then you have cruised to the right spot! Hertz offers a Competitive Compensation package! You have the potential to earn a bonus incentive which averages an additional $7.96 per hour in addition",
+      "posted_date": "2026-12-16T05:43:58Z",
+      "description": "Store 6002335: 810 Sackville Drive, LOWER SACKVILLE, Nova Scotia B4E 1R7 Customer Service Representative As a Customer Service Representative, you will enjoy: Flexible schedules Large, stable employer Opportunities for fast career advancement Task variety Weekly pay Night shift premium Employee discount Scholarship program Years of service Recognition program Supporting temporary workers through P",
       "matched_keywords": [
         "customer service representative",
         "customer service"
@@ -912,51 +739,131 @@
     },
     {
       "score": 53,
-      "title": "Brand Ambassador - Plinko",
-      "company": "Brand Momentum",
-      "location": "North Battleford, Battleford North",
-      "url": "https://www.adzuna.ca/details/6004912633?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Part-time",
-      "posted_date": "2026-12-15T05:45:43Z",
-      "description": "Job Description Job Description In-Store Product Sampler / Brand Ambassador (Event Activation Specialist) Position Overview: We are seeking a dynamic and outgoing Brand Ambassador to support an exciting and engaging Big box re-opening event. This event is designed to thank big box shoppers for their loyalty during the store's construction period. Job Type: Part-time, Contract (for timeline mention",
-      "matched_keywords": [
-        "brand ambassador",
-        "AI"
-      ]
-    },
-    {
-      "score": 50,
-      "title": "IT Support Manager",
-      "company": "FWT Holdings",
-      "location": "Ottawa, Ottawa region",
-      "url": "https://www.adzuna.ca/details/6005483539?utm_medium=api&utm_source=faa80cd6",
-      "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
-      "job_type": "Not specified",
-      "posted_date": "2026-12-15T17:42:54Z",
-      "description": "Job Description Job Description PLEASE NOTE: We are only considering resumes from individuals who are based in the Ottawa area or are planning to move here, independent of this position. Employment History - Must Haves: Experience dealing with external clients. Ten years of IT employment. Experience being responsible for time tracking and reporting. Experience managing junior and intermediate tech",
-      "matched_keywords": [
-        "IT support"
-      ]
-    },
-    {
-      "score": 50,
-      "title": "IT Support Specialist",
-      "company": "Canuck Place Children's Hospice",
-      "location": "Abbotsford, Fraser Valley",
-      "url": "https://www.adzuna.ca/details/6005648243?utm_medium=api&utm_source=faa80cd6",
+      "title": "Customer Service Representative",
+      "company": "Patterson Dental Supply",
+      "location": "Canada",
+      "url": "https://www.adzuna.ca/details/5997395210?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Full-time",
-      "posted_date": "2026-12-15T20:27:18Z",
-      "description": "Job Title: IT Support Specialist Location: Abbotsford, BC Reporting to: Head of Technology Services Job status: Permanent Full-time FTE (75 hours bi-weekly) Compensation: $68,752 \u2013 76,497 per year We want our staff to \u201cthrive\u201d not just survive, so Canuck Place is committed to living our values of care exceeding not just minimum wage but living wage in B.C. This means that regardless of role our en",
+      "posted_date": "2026-12-10T05:44:30Z",
+      "description": "Patterson isn't just a place to work, it's a partner that cares about your success. One of the distinguishing marks of our company is the talented people who embrace the people-first, always advancing, and results-driven culture. Professional growth abounds in this motivating environment. We value the diverse talents and experiences our employees bring to Patterson and believe that they build a st",
       "matched_keywords": [
-        "IT support"
+        "customer service representative",
+        "customer service"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "DanceBUG - Media Quality and Technical Support Specialist",
+      "company": "DanceBug - Kombo",
+      "location": "North York, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/6006064096?se=-qmBYZD58RG0VZdvhBX8kw&utm_medium=api&utm_source=faa80cd6&v=EA348665C818C535D917B31EFEB822196D76052A",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-16T03:15:27Z",
+      "description": "About the role DanceBUG captures and delivers video and photography from dance competitions and recitals. We are looking for someone with practical media production knowledge, strong computer skills and a methodical approach to solving problems. You will help field photographers and videographers keep recording and streaming successfully, then check that each assigned event\u2019s media is complete, co",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "DanceBUG - Media Quality and Technical Support Specialist",
+      "company": "DanceBug - Kombo",
+      "location": "North York, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/6006064096?se=IhARYpD58RGdMLHS8Wu_gw&utm_medium=api&utm_source=faa80cd6&v=EA348665C818C535D917B31EFEB822196D76052A",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-16T03:15:27Z",
+      "description": "About the role DanceBUG captures and delivers video and photography from dance competitions and recitals. We are looking for someone with practical media production knowledge, strong computer skills and a methodical approach to solving problems. You will help field photographers and videographers keep recording and streaming successfully, then check that each assigned event\u2019s media is complete, co",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "DanceBUG - Media Quality and Technical Support Specialist",
+      "company": "DanceBug - Kombo",
+      "location": "North York, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/6006064096?se=GlFkYpD58RGdMLHS8Wu_gw&utm_medium=api&utm_source=faa80cd6&v=EA348665C818C535D917B31EFEB822196D76052A",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-16T03:15:27Z",
+      "description": "About the role DanceBUG captures and delivers video and photography from dance competitions and recitals. We are looking for someone with practical media production knowledge, strong computer skills and a methodical approach to solving problems. You will help field photographers and videographers keep recording and streaming successfully, then check that each assigned event\u2019s media is complete, co",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "DanceBUG - Media Quality and Technical Support Specialist",
+      "company": "DanceBug - Kombo",
+      "location": "North York, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/6006064096?se=VBbEYpD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=EA348665C818C535D917B31EFEB822196D76052A",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-16T03:15:27Z",
+      "description": "About the role DanceBUG captures and delivers video and photography from dance competitions and recitals. We are looking for someone with practical media production knowledge, strong computer skills and a methodical approach to solving problems. You will help field photographers and videographers keep recording and streaming successfully, then check that each assigned event\u2019s media is complete, co",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "DanceBUG - Media Quality and Technical Support Specialist",
+      "company": "DanceBug - Kombo",
+      "location": "North York, Toronto",
+      "url": "https://www.adzuna.ca/land/ad/6006064096?se=Ms8dY5D58RG8CKkJbp3zTg&utm_medium=api&utm_source=faa80cd6&v=EA348665C818C535D917B31EFEB822196D76052A",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-16T03:15:27Z",
+      "description": "About the role DanceBUG captures and delivers video and photography from dance competitions and recitals. We are looking for someone with practical media production knowledge, strong computer skills and a methodical approach to solving problems. You will help field photographers and videographers keep recording and streaming successfully, then check that each assigned event\u2019s media is complete, co",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "DanceBUG - Media Quality and Technical Support Specialist",
+      "company": "DanceBug - Kombo",
+      "location": "Canada",
+      "url": "https://www.adzuna.ca/land/ad/6006064095?se=Ms8dY5D58RG8CKkJbp3zTg&utm_medium=api&utm_source=faa80cd6&v=0CDABB3248CE7E2DBD00649639B39CBB58ED797B",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-16T03:15:27Z",
+      "description": "About the role DanceBUG captures and delivers video and photography from dance competitions and recitals. We are looking for someone with practical media production knowledge, strong computer skills and a methodical approach to solving problems. You will help field photographers and videographers keep recording and streaming successfully, then check that each assigned event\u2019s media is complete, co",
+      "matched_keywords": [
+        "technical support"
+      ]
+    },
+    {
+      "score": 50,
+      "title": "Brand Ambassador",
+      "company": "Endo Networks",
+      "location": "Ajax, Durham region",
+      "url": "https://www.adzuna.ca/details/6007089663?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Full-time",
+      "posted_date": "2026-12-16T13:56:32Z",
+      "description": "Endo Networks is looking for Lead Generators to represent us at various Costco locations throughout the East region, for a global industry leader in water treatment for over 45 years! Locations include but not limited to Oshawa, Ajax, Scarborough, Richmond Hill, Mississauga, Oakville, and Burlington. If you are personable, energetic, self-motivated, passionate, well-spoken, and fun, we want you! W",
+      "matched_keywords": [
+        "brand ambassador"
       ]
     },
     {
@@ -964,7 +871,7 @@
       "title": "Radiologist Contractor - Canada (Remote)",
       "company": "Prenuvo",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5988667003?se=XA2Z9RD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=C24B2462AB5527E3E366A32CB09A8A5D686FA050",
+      "url": "https://www.adzuna.ca/land/ad/5988667003?se=sniKY5D58RG0VZdvhBX8kw&utm_medium=api&utm_source=faa80cd6&v=C24B2462AB5527E3E366A32CB09A8A5D686FA050",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -980,7 +887,7 @@
       "title": "Radiologist Contractor - Canada (Remote)",
       "company": "Prenuvo",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5988667003?se=9vna9RD58RGVSuyi0NWszQ&utm_medium=api&utm_source=faa80cd6&v=C24B2462AB5527E3E366A32CB09A8A5D686FA050",
+      "url": "https://www.adzuna.ca/land/ad/5988667003?se=ku73Y5D58RGl7Jk4ruVApA&utm_medium=api&utm_source=faa80cd6&v=C24B2462AB5527E3E366A32CB09A8A5D686FA050",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -996,7 +903,7 @@
       "title": "Radiologist Contractor - Canada (Remote)",
       "company": "Prenuvo",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/5988667003?se=NhtR9hD58RG5bK-i6wAoLA&utm_medium=api&utm_source=faa80cd6&v=C24B2462AB5527E3E366A32CB09A8A5D686FA050",
+      "url": "https://www.adzuna.ca/land/ad/5988667003?se=Mv7JZJD58RG0VZdvhBX8kw&utm_medium=api&utm_source=faa80cd6&v=C24B2462AB5527E3E366A32CB09A8A5D686FA050",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1012,7 +919,7 @@
       "title": "Sale Associate",
       "company": "Kognitive Sales Solutions",
       "location": "London, Middlesex",
-      "url": "https://www.adzuna.ca/land/ad/6004909739?se=oEkU-hD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=753C387CDC70AD0EF5311844B3109611B8CA541F",
+      "url": "https://www.adzuna.ca/land/ad/6004909739?se=ZlrjapD58RGItqoletWahQ&utm_medium=api&utm_source=faa80cd6&v=753C387CDC70AD0EF5311844B3109611B8CA541F",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1026,53 +933,149 @@
       ]
     },
     {
+      "score": 35,
+      "title": "Operations Officer I",
+      "company": "ICONMA, LLC",
+      "location": "Mississauga, Peel region",
+      "url": "https://www.adzuna.ca/details/6006198860?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$28,641\u2013$36,212",
+      "salary_min": 28641,
+      "job_type": "Contract",
+      "posted_date": "2026-12-16T05:46:54Z",
+      "description": "Job Description Job Description Our client, a Banking company, is looking for a Operations Officer I for their Mississauga ON Hybrid location. Responsibilities: Typical Day-to-Day Responsibilities: Process government Requests for Information (RFIs), review and verify client spending, information, and financial transactions, conduct client validation and ensure compliance with information requests.",
+      "matched_keywords": []
+    },
+    {
       "score": 33,
-      "title": "Intern, Software Developer, Stagiaire en D\u00e9veloppement Logiciel",
-      "company": "Autodesk",
-      "location": "Montr\u00e9al, Qu\u00e9bec",
-      "url": "https://www.adzuna.ca/details/6005016748?utm_medium=api&utm_source=faa80cd6",
+      "title": "IT - Support Engineer - Proficient",
+      "company": "Mindlance",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/6006201282?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-16T05:49:12Z",
+      "description": "Job Description Job Description Title: IAM Analyst Location: Toronto, ON (Onsite) Duration: 6  Months Daily Responsibilities: Daily processing of access requests. Access requests are received through self-service channels and direct from employees to a shared email bin for the team. Self-service process will be a technical process with an analyst provisioning access in application. On the email si",
+      "matched_keywords": [
+        "technical support (partial)",
+        "AI"
+      ]
+    },
+    {
+      "score": 33,
+      "title": "Summer 2027 Intern, Software Engineering",
+      "company": "Ryan",
+      "location": "North York, Toronto",
+      "url": "https://www.adzuna.ca/details/6006193364?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Contract",
-      "posted_date": "2026-12-15T07:54:56Z",
-      "description": "26WD102149 English posting follows. 26WD102149, Stagiaire, D\u00e9veloppeur de logiciels, Stagiaire en d\u00e9veloppement Aper\u00e7u du poste Nous recherchons un stagiaire en d\u00e9veloppement logiciel tr\u00e8s motiv\u00e9 pour rejoindre une \u00e9quipe de d\u00e9veloppement agile charg\u00e9e de cr\u00e9er des technologies de calcul et de gestion des donn\u00e9es bas\u00e9es sur le nuage. Vous devez poss\u00e9der de l\u2019exp\u00e9rience dans le d\u00e9veloppement et le ",
+      "posted_date": "2026-12-16T05:41:45Z",
+      "description": "\u200b Why Ryan? Competitive Pay and Paid Holidays: Earn while you learn and take time to recharge during firm-wide holidays Career Pathing: Set the foundation for a future full-time career with Ryan Hands-On Work: Work on high-impact projects for some of the world\u2019s largest companies Mentorship and Industry Connections: Learn from and work alongside leaders shaping the field All-Expense Trip to HQ: Su",
       "matched_keywords": [
         "software intern (partial)",
         "AI"
       ]
     },
     {
-      "score": 33,
-      "title": "Content Marketing Intern",
-      "company": "ProCogia",
-      "location": "Vancouver, Greater Vancouver",
-      "url": "https://www.adzuna.ca/details/6005497521?utm_medium=api&utm_source=faa80cd6",
+      "score": 30,
+      "title": "Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027",
+      "company": "Capital One",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/6006168089?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
-      "salary": null,
-      "salary_min": null,
+      "salary": "$69,326\u2013$101,337",
+      "salary_min": 69326,
       "job_type": "Contract",
-      "posted_date": "2026-12-15T17:51:55Z",
-      "description": "Job Description Job Description About ProCogia: ProCogia is a data and AI consulting firm helping organizations turn complex technology challenges into measurable business outcomes. We work across highly regulated and high-stakes industries, including telecommunications, financial services, life sciences, healthcare, and the public sector, where security, governance, reliability, and performance a",
+      "posted_date": "2026-12-16T05:26:53Z",
+      "description": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we\u2019ve been on a mission to change banking for good. We challenge the traditional",
       "matched_keywords": [
-        "AI intern (partial)",
-        "AI"
+        "software intern (partial)"
       ]
     },
     {
-      "score": 13,
-      "title": "IT and Business Systems Analyst, Job ID 145",
-      "company": "JVS Toronto",
+      "score": 30,
+      "title": "Intern, Full Stack Software Engineer - Team Sprout - Summer 2027",
+      "company": "Capital One",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/details/6005571368?utm_medium=api&utm_source=faa80cd6",
+      "url": "https://www.adzuna.ca/details/6006189573?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$69,326\u2013$101,337",
+      "salary_min": 69326,
+      "job_type": "Contract",
+      "posted_date": "2026-12-16T05:38:21Z",
+      "description": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we\u2019ve been on a mission to change banking for good. We challenge the traditional bank ",
+      "matched_keywords": [
+        "software intern (partial)"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
+      "company": "Capital One",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/6006200297?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": "$69,326\u2013$101,337",
+      "salary_min": 69326,
+      "job_type": "Contract",
+      "posted_date": "2026-12-16T05:48:00Z",
+      "description": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we\u2019ve been on a mission to change banking for good. We challenge the traditional ",
+      "matched_keywords": [
+        "software intern (partial)"
+      ]
+    },
+    {
+      "score": 30,
+      "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada",
+      "company": "Mastercard",
+      "location": "Greater Vancouver, British Columbia",
+      "url": "https://www.adzuna.ca/details/6006118863?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-16T04:43:15Z",
+      "description": "About Mastercard Mastercard is a trusted partner for the world's economies. Across payments, we build, power and secure solutions that move value-from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200 countries and territories to particip",
+      "matched_keywords": [
+        "software intern (partial)"
+      ]
+    },
+    {
+      "score": 16,
+      "title": "Account Coordinator, XM",
+      "company": "Acosta Group",
+      "location": "Toronto, Ontario",
+      "url": "https://www.adzuna.ca/details/6006119028?utm_medium=api&utm_source=faa80cd6",
+      "source": "adzuna",
+      "salary": null,
+      "salary_min": null,
+      "job_type": "Not specified",
+      "posted_date": "2026-12-16T04:43:42Z",
+      "description": "DESCRIPTION Mosaic is a leading North American Integrated Agency, specialized in connecting with consumers through Experiential Marketing, Sales & Merchandising, and Shopper Marketing. At Mosaic, we are never satisfied with the status quo and are in constant search for new ideas and new ways to help our clients build their brands amidst the evolving dynamics of empowered consumers and leveraging n",
+      "matched_keywords": [
+        "AI",
+        "sales"
+      ]
+    },
+    {
+      "score": 16,
+      "title": "Account Coordinator, XM",
+      "company": "Acosta",
+      "location": "East York, Toronto",
+      "url": "https://www.adzuna.ca/details/6006196722?utm_medium=api&utm_source=faa80cd6",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
       "job_type": "Full-time",
-      "posted_date": "2026-12-15T19:55:50Z",
-      "description": "Starting Salary : $65,000 - $75,000. Commensurate with experience Hours : 35 hours per week Location: Toronto, Ontario Employment Type: Full-time Start Date: As soon as possible Vacancy Type: Existing position About JVS Toronto At JVS Toronto, we believe everyone deserves the opportunity to build a meaningful career. Since 1947, we\u2019ve empowered thousands of individuals each year through employment",
+      "posted_date": "2026-12-16T05:44:44Z",
+      "description": "Description Mosaic is a leading North American Integrated Agency, specialized in connecting with consumers through Experiential Marketing, Sales & Merchandising, and Shopper Marketing. At Mosaic, we are never satisfied with the status quo and are in constant search for new ideas and new ways to help our clients build their brands amidst the evolving dynamics of empowered consumers and leveraging n",
       "matched_keywords": [
-        "STEM"
+        "AI",
+        "sales"
       ]
     },
     {
@@ -1080,7 +1083,7 @@
       "title": "Director Sales, Asian Markets",
       "company": "Pier 4 Ltd",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/6001429563?se=stXN_BD58RGqHfzX757Zeg&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
+      "url": "https://www.adzuna.ca/land/ad/6001429563?se=8GFhb5D58RG0VZdvhBX8kw&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1096,7 +1099,7 @@
       "title": "Director Sales, Asian Markets",
       "company": "Pier 4 Ltd",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/6001429563?se=RKIZ_RD58RGXkbzMuQQ19w&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
+      "url": "https://www.adzuna.ca/land/ad/6001429563?se=Pi3Zb5D58RGPc_XzyBVRNw&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1112,7 +1115,7 @@
       "title": "Director Sales, Asian Markets",
       "company": "Pier 4 Ltd",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/6001429563?se=RmBe_RD58RGVSuyi0NWszQ&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
+      "url": "https://www.adzuna.ca/land/ad/6001429563?se=svFAcJD58RGnyNp6in2TQg&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1128,7 +1131,7 @@
       "title": "Director Sales, Asian Markets",
       "company": "Pier 4 Ltd",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/6001429563?se=cAiR_RD58RGasIjh1W7pVw&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
+      "url": "https://www.adzuna.ca/land/ad/6001429563?se=DGDScJD58RG8CKkJbp3zTg&utm_medium=api&utm_source=faa80cd6&v=F3B048E41435B96E9D870EDCE4412A1B44AAC827",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
@@ -1144,7 +1147,7 @@
       "title": "Project Manager - Highways",
       "company": "Egis Group",
       "location": "Toronto, Ontario",
-      "url": "https://www.adzuna.ca/land/ad/6004605067?se=Kiaf9BD58RGrdLAY06JkXg&utm_medium=api&utm_source=faa80cd6&v=4F30965586AA86FFAB385463919988FBCFC4730E",
+      "url": "https://www.adzuna.ca/land/ad/6004605067?se=IhARYpD58RGdMLHS8Wu_gw&utm_medium=api&utm_source=faa80cd6&v=4F30965586AA86FFAB385463919988FBCFC4730E",
       "source": "adzuna",
       "salary": null,
       "salary_min": null,
